@@ -242,6 +242,30 @@
         "4/4 Char Dham Complete!",
         "Divya Desham"
       ]
+    },
+    {
+      "id": "karnataka-local-tbd",
+      "name": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "yearMonth": "Date TBD",
+      "startDate": "",
+      "endDate": "",
+      "dated": false,
+      "color": "#c2410c",
+      "dateBadge": "Local Yatras",
+      "dateRangeLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "operator": "Family Road & Temple Circuits",
+      "websiteUrl": "",
+      "region": "Karnataka · Tirumala · Lepakshi · Coorg · Wayanad",
+      "notes": "Visited local and weekend pilgrimages across Coastal Karnataka, Malnad, Hoysala belt, Lepakshi, Kodagu, and Wayanad.",
+      "placeCount": 17,
+      "has3DTerrain": true,
+      "heroPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
+      "featuredVideoUrl": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+      "badges": [
+        "All 5 Malnad–Coastal Pillars (Kukke · Dharmasthala · Udupi · Sringeri · Horanadu)",
+        "UNESCO Hoysala Twins (Belur & Halebidu)",
+        "Bylakuppe Golden Temple, Talacauvery & Wayanad Glass Temple"
+      ]
     }
   ],
   "places": [
@@ -10739,7 +10763,7 @@
       "elevationMeters": 50,
       "seasonContext": "Feb 2022 · Krishna River Cave Sanctuary",
       "story": "Ancient cave temple nestled beside the Krishna river, worshipped by Maharishi Bharadwaja.",
-      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tirumala_gopurams.JPG",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tirumala_Venkateswara_temple_entrance_09062015.JPG",
       "videoUrl": "",
       "youtubeId": "",
       "visited": true,
@@ -10750,7 +10774,7 @@
       ],
       "gallery": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tirumala_gopurams.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tirumala_Venkateswara_temple_entrance_09062015.JPG",
           "label": "Sanctum & Heritage View",
           "category": "exterior",
           "caption": "Matapalli — Suryapet, Telangana"
@@ -16425,160 +16449,6 @@
       }
     },
     {
-      "id": "virtual-tirumala",
-      "yatraId": "virtual-wishlist",
-      "yatraName": "Virtual Tour & Iconic Highlights",
-      "dayLabel": "Divya Desham #99 · Virtual Tour",
-      "stopNumber": 1,
-      "name": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99)",
-      "location": "Tirumala Hills, Tirupati, Andhra Pradesh",
-      "deity": "Vishnu / Sri Venkateswara (Kaliyuga Vaikuntha)",
-      "lat": 13.6833,
-      "lng": 79.3472,
-      "use3DTerrain": true,
-      "elevationMeters": 853,
-      "seasonContext": "Saptagiri Seven Hills forest shrine glowing under Ananda Nilayam golden vimana",
-      "story": "Perched at 853m atop the sacred Seshachalam Seven Hills, Bhooloka Vaikuntha Tirumala awaits your virtual darshan of Kaliyuga's Supreme Protector Sri Srinivasa Perumal.",
-      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tirumala_Venkateswara_temple_entrance_09062015.JPG",
-      "videoUrl": "",
-      "youtubeId": "",
-      "visited": false,
-      "isJourneyHighlight": false,
-      "isLandmark": true,
-      "tags": [
-        "vishnu",
-        "divya-desham",
-        "himalaya",
-        "virtual-tour",
-        "festival-prasad"
-      ],
-      "gallery": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tirumala_Venkateswara_temple_entrance_09062015.JPG",
-          "label": "Tirumala Temple Entrance",
-          "category": "exterior",
-          "caption": "Devotees gathering beneath the sunlit towers of Tirumala Sri Venkateswara Temple"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tirumala_gopurams.JPG",
-          "label": "Ananda Nilayam & Gopurams",
-          "category": "interior",
-          "caption": "Tiered golden Ananda Nilayam spire overlooking Pushkarini and prakaram galleries"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Maha_Dwaram_of_Venkateswara_temples%2C_Tirupati.jpg/960px-Maha_Dwaram_of_Venkateswara_temples%2C_Tirupati.jpg",
-          "label": "Maha Dwaram Tower",
-          "category": "idol",
-          "caption": "Carved Dravidian Maha Dwaram gateway framed against the green Saptagiri hills"
-        },
-        {
-          "url": "https://images.unsplash.com/photo-1733805569204-41768c7d8c0f?fm=jpg&q=60&w=1600&auto=format&fit=crop",
-          "label": "Evening & Night Lights",
-          "caption": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99) — Morning darshan view & architectural silhouette",
-          "category": "evening"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tirupati_laddu%2C_tirupati_%2C_andhra_pradesh-_DSC_0004.jpg",
-          "label": "Sacred Prasad & Offerings",
-          "caption": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99) — Sanctum idol & Garbhagriha devotional focus",
-          "category": "prasad"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/A_Tirupathi_laddu.jpg",
-          "label": "Sacred Prasad & Offerings",
-          "caption": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99) — Carved stone mandapam & inner courtyard corridors",
-          "category": "prasad"
-        },
-        {
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Night_view_of_Srisailam_Temple_South_Gopuram.jpg/1280px-Night_view_of_Srisailam_Temple_South_Gopuram.jpg",
-          "label": "Evening & Night Lights",
-          "caption": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99) — Evening Sandhya Aarti & warm twilight illumination",
-          "category": "evening"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/SkhtGopuramNight.jpg",
-          "label": "Evening & Night Lights",
-          "caption": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99) — Night floodlit shikara & tranquil after-dark vista",
-          "category": "evening"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sri_Ranganatha_Swamy_Temple_Srirangam.jpg",
-          "label": "Evening & Night Lights",
-          "caption": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99) — Approaching temple bazaar street & Pilgrim avenue",
-          "category": "evening"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bazaar_inside_the_Meenakshi_Temple%2C_Madurai_%284%29_%2836807423404%29.jpg",
-          "label": "Temple Streets & Bazaars",
-          "caption": "Tirumala Sri Venkateswara Swamy Temple (Divya Desham #99) — Fresh marigold, jasmine & puja-basket roadside shops",
-          "category": "street"
-        }
-      ],
-      "tourGuide": {
-        "idolAndSanctum": "Inside the Kulasekhara Padi threshold stands the towering 8-foot Swayambhu black stone murti of Sri Venkateswara—whose real sculpted hair curls shine on the crown while His right hand points downward to His lotus feet in Varada mudra.",
-        "popularLegends": "Because Lord Venkateswara borrowed celestial gold from Kubera for Padmavati Devi's wedding, devout pilgrims lovingly offer Tulabharam and Srivari Hundi gifts across centuries—yet the sanctum lamp flames gently without extinguishing.",
-        "historicalDetails": "Patronized generously by Pallava Queen Samavai (614 CE), Cholas, and Vijayanagara Emperor Sri Krishnadevaraya (copper bronze idols of him & his queens still stand inside!), making it the world's most visited living pilgrimage center.",
-        "mythologyRefs": "Sung across 202 Azhwar pasurams as Divya Desham #99 (Thiruvenkatam) in Nammazhwar, Kulasekhara & Andal hymns.",
-        "journeyTip": "Free battery shuttles, senior darshan queues, and Srivari Mettu / Alipiri scenic forest drives make Tirumala comfortable at any age."
-      },
-      "tripColor": "#0d9488",
-      "travelDateBadge": "Virtual Tour",
-      "travelDateLabel": "Not Yet Visited · Virtual Tour",
-      "ambientProfile": "himalaya-wind",
-      "ambientLabel": "Himalayan Breeze & Singing Bowl",
-      "audioLinks": [
-        {
-          "kind": "temple-bhajan",
-          "title": "Tirumala Sri Venkateswara Suprabhatham — MS Subbulakshmi",
-          "url": "https://www.youtube.com/watch?v=IrubswcB5lA",
-          "youtubeId": "IrubswcB5lA",
-          "durationHint": "24 min",
-          "deityTag": "Sri Venkateswara"
-        },
-        {
-          "kind": "deity-hymn",
-          "title": "Annamacharya Sankeerthanalu — Classical Renditions",
-          "url": "https://www.youtube.com/watch?v=iS95s9CV0UE",
-          "youtubeId": "iS95s9CV0UE",
-          "durationHint": "18 min",
-          "deityTag": "Sri Venkateswara"
-        },
-        {
-          "kind": "dance-culture",
-          "title": "Kuchipudi Classical Temple Dance — Annamacharya Padam",
-          "url": "https://www.youtube.com/watch?v=i1ARbd_HHb0",
-          "youtubeId": "i1ARbd_HHb0",
-          "durationHint": "7 min",
-          "deityTag": "Krishna · Kuchipudi Dance"
-        },
-        {
-          "kind": "podcast",
-          "title": "Journey Through the 108 Divya Deshams — Temple Stories",
-          "url": "https://www.youtube.com/watch?v=Cixu-UT3s6g",
-          "youtubeId": "Cixu-UT3s6g",
-          "durationHint": "22 min",
-          "deityTag": "108 Divya Deshams"
-        }
-      ],
-      "prasad": {
-        "title": "GI-Tagged Srivari Tirupati Laddu, Vada, Pulihora & Chakkara Pongali",
-        "details": "World-famous fragrant Srivari Tirupati Laddu (Boondi pearls fried in pure ghee with cashew, raisin, cardamom, and edible camphor), plus Anna Prasadam free meals inside Tarigonda Vengamamba complex."
-      },
-      "rituals": "02:30 AM Suprabhata Seva ('Kausalya Supraja Rama'), Thomala floral garland dressing, Archana, and Thursday Netra Darshanam & Poolangi flower coat.",
-      "annualFestivals": "Annual Srivari Brahmotsavam (Sept–Oct 9-day Garuda Seva gathering 500,000+ devotees) and Vaikunta Ekadashi Mukkoti.",
-      "culturalPractice": "Saint Tallapaka Annamacharya's 32,000 Telugu Sankeerthanas preserved on copper plates right across the temple courtyard, plus Kuchipudi devotional recitals.",
-      "mythology": {
-        "epicSource": "Venkatachala Mahatmyam, Varaha Purana & 10 Azhwars (Divya Desham #99 — Thiruvengadam)",
-        "deityForm": "Swayambhu Sri Venkateswara (Srinivasa / Balaji, Kaliyuga Pratyaksha Daivam)",
-        "episode": "Following Bhrigu Maharishi's test, Lord Vishnu arrived on the Seven Hills to wed Goddess Padmavati, borrowing Kubera's wealth to repay across Kaliyuga."
-      },
-      "history": {
-        "ageApprox": ">2,000 years (attested in Silappathikaram & Tolkappiyam; Ananda Nilayam golden Vimana ~12th–15th century CE)",
-        "builtBy": "Pallavas, Cholas, Pandyas & Vijayanagara Emperors (Sri Krishnadevaraya visited 7 times with queens Tirumala Devi & Chinnadevi, immortalized in bronze statues inside the temple)",
-        "historicalEvents": "Uninterrupted living archive of over 1,150 stone inscriptions chronicling Pallava through Vijayanagara royal grants."
-      }
-    },
-    {
       "id": "virtual-ahobilam",
       "yatraId": "virtual-wishlist",
       "yatraName": "Virtual Tour & Iconic Highlights",
@@ -16883,159 +16753,6 @@
         "ageApprox": ">1,500 years in Sangam/Nayanmar poetry; Chola golden-roofed Chit Sabha ~10th–13th centuries CE",
         "builtBy": "Early & Imperial Cholas (Parantaka Chola I roofed the golden Kanaka Sabha c. 907 CE) & Pallavas",
         "historicalEvents": "Only Divya Desham where devotees stand in one courtyard spot and behold both Lord Shiva (Nataraja) and Lord Vishnu (Govindaraja) simultaneously."
-      }
-    },
-    {
-      "id": "virtual-udupi-krishna",
-      "yatraId": "virtual-wishlist",
-      "yatraName": "Virtual Tour & Iconic Highlights",
-      "dayLabel": "Ashta Mathas · Virtual Tour",
-      "stopNumber": 4,
-      "name": "Udupi Sri Krishna Matha & Kanakana Kindi",
-      "location": "Udupi, Coastal Karnataka",
-      "deity": "Vishnu / Balakrishna",
-      "lat": 13.3409,
-      "lng": 74.7519,
-      "use3DTerrain": false,
-      "elevationMeters": 27,
-      "seasonContext": "Coastal temple town echoing with Madhva bhajans & silver chariot lamps",
-      "story": "Home of the enchanting 800-year-old Saligrama child Krishna churning butter, beheld famously through the silver-framed nine-holed Kanakana Kindi window.",
-      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Udupi_Sri_Krishna_Matha_Temple.jpg",
-      "videoUrl": "",
-      "youtubeId": "",
-      "visited": false,
-      "isJourneyHighlight": false,
-      "isLandmark": true,
-      "tags": [
-        "vishnu",
-        "heritage",
-        "virtual-tour",
-        "festival-prasad"
-      ],
-      "gallery": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Udupi_Sri_Krishna_Matha_Temple.jpg",
-          "label": "Car Street Matha Facade",
-          "category": "exterior",
-          "caption": "Gopuram entrance to the 13th-century Sri Krishna Matha courtyard"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Udupi_Sri_krishna_matha_Temple_pond.jpg",
-          "label": "Madhwa Sarovara Tank",
-          "category": "interior",
-          "caption": "Tranquil red-roofed Vasantha Mantapa pavilion centered in the sacred temple pond"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Sri_Krishna_Matha_%28Monastery%29_and_temple%2C_Udupi_Karnataka.jpg",
-          "label": "Sanctum Mukhamandapa",
-          "category": "idol",
-          "caption": "Carved gateway beneath Lord Krishna's silver-gilded shrine"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/PURI_JAGANATHA_TEMPLE%2C_PURI%2C_ORISSA%2C_INDIA%2C_ASIA.jpg",
-          "label": "Exterior & Courtyard",
-          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Morning architecture bathed in crisp daylight",
-          "category": "exterior"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sri_Ranganatha_Swamy_Temple_Srirangam.jpg",
-          "label": "Temple Streets & Bazaars",
-          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Approaching temple avenue & welcoming torana gateway",
-          "category": "street"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/A_flower_garland_shop_in_Varanasi.jpg",
-          "label": "Temple Streets & Bazaars",
-          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Traditional flower garland & prasad vendor stalls",
-          "category": "street"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tirupati_laddu%2C_tirupati_%2C_andhra_pradesh-_DSC_0004.jpg",
-          "label": "Sacred Prasad & Offerings",
-          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Blessed festival sweets, kumkum & temple prasad offerings",
-          "category": "prasad"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Market_within_the_Meenakshi_Temple_at_Madurai.jpg",
-          "label": "Interiors & Mandapam",
-          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Ornate stone mandapam columns & carved heritage hall",
-          "category": "interior"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Dashashwamedh_Ghat%2C_Ganga%2C_Varanasi.jpg",
-          "label": "Evening & Night Lights",
-          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Golden hour & dusk lamps along sacred steps",
-          "category": "evening"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shree_Somnath_Temple.jpg",
-          "label": "Evening & Night Lights",
-          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Nighttime temple illumination glowing for late darshan",
-          "category": "evening"
-        }
-      ],
-      "tourGuide": {
-        "idolAndSanctum": "Sri Madhvacharya pulled this glowing Saligrama child Krishna idol from a block of sacred Gopi Chandana aboard a storm-tossed Dwaraka ship! Uniquely, Krishna turns West toward devotees through the perforated Navagraha / Kanakana Kindi lattice.",
-        "popularLegends": "16th-century poet-saint Kanakadasa was barred from entering the front hall, so he sang in tears behind the outer wall—until Lord Krishna turned completely around 180 degrees and split a crack in the stone wall to grant him eternal darshan!",
-        "historicalDetails": "Managed continuously in two-year rotating turns (Paryaya) by eight monastic Ashta Mathas established by Sri Madhvacharya around 1278 CE.",
-        "mythologyRefs": "Celebrated across Haridasa Dasa Sahitya (Purandaradasa & Kanakadasa kirtans) and Dvaita Vedanta history.",
-        "journeyTip": "Every evening pilgrims sit along the Madhwa Sarovara lake steps before tasting warm Udupi temple Annaprasad served on plantain leaves."
-      },
-      "tripColor": "#0d9488",
-      "travelDateBadge": "Virtual Tour",
-      "travelDateLabel": "Not Yet Visited · Virtual Tour",
-      "ambientProfile": "ocean-temple",
-      "ambientLabel": "Coastal Ocean Surf & Temple Bell",
-      "audioLinks": [
-        {
-          "kind": "deity-hymn",
-          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
-          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
-          "youtubeId": "e4-J0D9v86I",
-          "durationHint": "8 min",
-          "deityTag": "Balakrishna"
-        },
-        {
-          "kind": "dance-culture",
-          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
-          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
-          "youtubeId": "KRsbas2CzPQ",
-          "durationHint": "9 min",
-          "deityTag": "Karnataka Folk Theatre"
-        },
-        {
-          "kind": "deity-hymn",
-          "title": "Achyutam Keshavam — Serene Krishna Bhajan",
-          "url": "https://www.youtube.com/watch?v=pzzPowh241o",
-          "youtubeId": "pzzPowh241o",
-          "durationHint": "5 min",
-          "deityTag": "Sri Krishna"
-        },
-        {
-          "kind": "podcast",
-          "title": "Udupi Kanakana Kindi — The Story & Dasa Heritage",
-          "url": "https://www.youtube.com/watch?v=HYaHmL_bMqg",
-          "youtubeId": "HYaHmL_bMqg",
-          "durationHint": "10 min",
-          "deityTag": "Udupi Balakrishna"
-        }
-      ],
-      "prasad": {
-        "title": "Udupi Anna Santarpane (Sattvik Banana-Leaf Feast), Chakkuli & Hayagreeva Maddi",
-        "details": "Unforgettable Udupi temple Annadana served cleanly on plantain leaves by Shivalli cooks—famous for Hayagreeva Maddi (bengal gram & jaggery-coconut fudge) and crispy Chakkuli."
-      },
-      "rituals": "Darshan through the 9-holed silver-plated Kanakana Kindi window, daily 14 Poojas from dawn Nirmalya to night Dolotsava inside the sanctum.",
-      "annualFestivals": "Paryaya Festival (biennial Jan 18 grand handover between the 8 Ashtamathas), Krishna Janmashtami Mosaru Kudike (pot-breaking), and Vitla Pindi.",
-      "culturalPractice": "Haridasa Dasa Sahitya songs ('Krishna Nee Begane Baro' by Vyasatirtha, Purandara Dasa & Kanakadasa) plus colorful coastal Yakshagana all-night dance drama.",
-      "mythology": {
-        "epicSource": "Dvaita Tradition & Sumadhva Vijaya",
-        "deityForm": "Balakrishna holding Churning Rod (Kudugolu) & Rope, facing West toward Kanakana Kindi",
-        "episode": "Madhwacharya rescued an idol encased in sacred Gopi Chandan clay from a storm-tossed Dwaraka ship; centuries later, Krishna turned 180 degrees from East to West to grant darshan through a cracked wall to humble devotee Kanakadasa."
-      },
-      "history": {
-        "ageApprox": "~740+ years (established 1278–1280 CE)",
-        "builtBy": "Dvaita Vedanta founder Sri Madhwacharya; 8 Ashtamathas rotated since Sri Vadiraja Swamiji's biennial Paryaya reform (~1522 CE)",
-        "historicalEvents": "Cradle of Udupi cuisine and Karnataka's Haridasa devotional music movement."
       }
     },
     {
@@ -19616,6 +19333,2519 @@
         "ageApprox": "~600–1,400+ years across Pallava, Chola, Pandya, Nayak & Travancore reigns",
         "builtBy": "Imperial Cholas, Pandyas, Vijayanagara & Madurai Nayak builders",
         "historicalEvents": "Contains some of humanity's tallest sculpted granite Gopurams, pillared corridors, and rock-cut sanctums."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-1",
+      "stopNumber": 1,
+      "name": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99)",
+      "location": "Tirumala Hills, Tirupati, Andhra Pradesh",
+      "deity": "Vishnu / Sri Venkateswara (Kaliyuga Vaikuntha)",
+      "lat": 13.6833,
+      "lng": 79.3472,
+      "use3DTerrain": true,
+      "elevationMeters": 853,
+      "seasonContext": "Saptagiri Seven Hills forest shrine beneath the golden Ananda Nilayam",
+      "story": "Perched at 853m atop the sacred Seshachalam Seven Hills, Bhooloka Vaikuntha Tirupati is South India's most cherished family pilgrimage to Kaliyuga's Supreme Protector Sri Srinivasa Perumal.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tirumala_gopurams.JPG",
+      "videoUrl": "https://www.youtube.com/watch?v=IrubswcB5lA",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "vishnu",
+        "divya-desham",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tirumala_gopurams.JPG",
+          "label": "Ananda Nilayam & Gopurams",
+          "category": "exterior",
+          "caption": "Tiered golden Ananda Nilayam spire overlooking Pushkarini and prakaram galleries"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tirumala_Venkateswara_temple_entrance_09062015.JPG",
+          "label": "Temple Courtyard",
+          "category": "interior",
+          "caption": "Pilgrims gathering beneath the sunlit towers of Tirumala Sri Venkateswara Temple"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Maha_Dwaram_of_Venkateswara_temples%2C_Tirupati.jpg/960px-Maha_Dwaram_of_Venkateswara_temples%2C_Tirupati.jpg",
+          "label": "Maha Dwaram Tower",
+          "category": "idol",
+          "caption": "Carved Dravidian Maha Dwaram gateway framed against the green Saptagiri hills"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1733805569204-41768c7d8c0f?fm=jpg&q=60&w=1600&auto=format&fit=crop",
+          "label": "Evening & Night Lights",
+          "caption": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99) — Morning darshan view & architectural silhouette",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tirupati_laddu%2C_tirupati_%2C_andhra_pradesh-_DSC_0004.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99) — Sanctum idol & Garbhagriha devotional focus",
+          "category": "prasad"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/A_Tirupathi_laddu.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99) — Carved stone mandapam & inner courtyard corridors",
+          "category": "prasad"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Night_view_of_Srisailam_Temple_South_Gopuram.jpg/1280px-Night_view_of_Srisailam_Temple_South_Gopuram.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99) — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/SkhtGopuramNight.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99) — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sri_Ranganatha_Swamy_Temple_Srirangam.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99) — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bazaar_inside_the_Meenakshi_Temple%2C_Madurai_%284%29_%2836807423404%29.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Tirumala Sri Venkateswara Swamy Temple (Tirupati · Divya Desham #99) — Annual Utsav, floating diyas & festive congregation",
+          "category": "street"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Inside the Kulasekhara Padi threshold stands the towering 8-foot Swayambhu black stone murti of Sri Venkateswara—whose real sculpted hair curls shine on the crown while His right hand points downward to His lotus feet in Varada mudra.",
+        "popularLegends": "Because Lord Venkateswara borrowed celestial gold from Kubera for Padmavati Devi's wedding, devout pilgrims lovingly offer Tulabharam and Srivari Hundi gifts across centuries while the sanctum lamp never extinguishes.",
+        "historicalDetails": "Patronized generously by Pallava Queen Samavai (614 CE), Cholas, and Vijayanagara Emperor Sri Krishnadevaraya (copper bronze idols of him & his queens still stand inside the courtyard!).",
+        "mythologyRefs": "Sung across 202 Azhwar pasurams as Divya Desham #99 (Thiruvenkatam) in Nammazhwar, Kulasekhara & Andal hymns.",
+        "journeyTip": "Free battery shuttles, senior darshan lines, and scenic Srivari Mettu / Alipiri mountain roads make Tirumala welcoming at any age."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "IrubswcB5lA",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Tirumala Sri Venkateswara Suprabhatham — MS Subbulakshmi",
+          "url": "https://www.youtube.com/watch?v=IrubswcB5lA",
+          "youtubeId": "IrubswcB5lA",
+          "durationHint": "24 min",
+          "deityTag": "Sri Venkateswara"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Annamacharya Sankeerthanalu — Classical Renditions",
+          "url": "https://www.youtube.com/watch?v=iS95s9CV0UE",
+          "youtubeId": "iS95s9CV0UE",
+          "durationHint": "18 min",
+          "deityTag": "Sri Venkateswara"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Kuchipudi Classical Temple Dance — Annamacharya Padam",
+          "url": "https://www.youtube.com/watch?v=i1ARbd_HHb0",
+          "youtubeId": "i1ARbd_HHb0",
+          "durationHint": "7 min",
+          "deityTag": "Krishna · Kuchipudi Dance"
+        },
+        {
+          "kind": "podcast",
+          "title": "Journey Through the 108 Divya Deshams — Temple Stories",
+          "url": "https://www.youtube.com/watch?v=Cixu-UT3s6g",
+          "youtubeId": "Cixu-UT3s6g",
+          "durationHint": "22 min",
+          "deityTag": "108 Divya Deshams"
+        }
+      ],
+      "prasad": {
+        "title": "GI-Tagged Srivari Tirupati Laddu, Vada, Pulihora & Chakkara Pongali",
+        "details": "World-famous fragrant Srivari Tirupati Laddu (Boondi pearls fried in pure ghee with cashew, raisin, cardamom, and edible camphor), plus Anna Prasadam free meals inside Tarigonda Vengamamba complex."
+      },
+      "rituals": "02:30 AM Suprabhata Seva ('Kausalya Supraja Rama'), Thomala floral garland dressing, Archana, and Thursday Netra Darshanam & Poolangi flower coat.",
+      "annualFestivals": "Annual Srivari Brahmotsavam (Sept–Oct 9-day Garuda Seva gathering 500,000+ devotees) and Vaikunta Ekadashi Mukkoti.",
+      "culturalPractice": "Saint Tallapaka Annamacharya's 32,000 Telugu Sankeerthanas preserved on copper plates right across the temple courtyard, plus Kuchipudi devotional recitals.",
+      "mythology": {
+        "epicSource": "Venkatachala Mahatmyam, Varaha Purana & 10 Azhwars (Divya Desham #99 — Thiruvengadam)",
+        "deityForm": "Swayambhu Sri Venkateswara (Srinivasa / Balaji, Kaliyuga Pratyaksha Daivam)",
+        "episode": "Following Bhrigu Maharishi's test, Lord Vishnu arrived on the Seven Hills to wed Goddess Padmavati, borrowing Kubera's wealth to repay across Kaliyuga."
+      },
+      "history": {
+        "ageApprox": ">2,000 years (attested in Silappathikaram & Tolkappiyam; Ananda Nilayam golden Vimana ~12th–15th century CE)",
+        "builtBy": "Pallavas, Cholas, Pandyas & Vijayanagara Emperors (Sri Krishnadevaraya visited 7 times with queens Tirumala Devi & Chinnadevi, immortalized in bronze statues inside the temple)",
+        "historicalEvents": "Uninterrupted living archive of over 1,150 stone inscriptions chronicling Pallava through Vijayanagara royal grants."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-2",
+      "stopNumber": 2,
+      "name": "Udupi Sri Krishna Matha & Kanakana Kindi",
+      "location": "Udupi, Coastal Karnataka",
+      "deity": "Vishnu / Balakrishna",
+      "lat": 13.3409,
+      "lng": 74.752,
+      "use3DTerrain": false,
+      "elevationMeters": 27,
+      "seasonContext": "Coastal temple town echoing with Madhva bhajans & silver chariot lamps",
+      "story": "Home of the enchanting 750-year-old Saligrama child Krishna churning butter, beheld famously through the silver-framed nine-holed Kanakana Kindi window.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Udupi_Sri_Krishna_Matha_Temple.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "vishnu",
+        "heritage",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Udupi_Sri_Krishna_Matha_Temple.jpg",
+          "label": "Car Street Matha Facade",
+          "category": "exterior",
+          "caption": "Gopuram entrance to the 13th-century Sri Krishna Matha courtyard"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Udupi_Sri_krishna_matha_Temple_pond.jpg",
+          "label": "Madhwa Sarovara Tank",
+          "category": "interior",
+          "caption": "Tranquil red-roofed Vasantha Mantapa pavilion centered in the sacred temple pond"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Sri_Krishna_Matha_%28Monastery%29_and_temple%2C_Udupi_Karnataka.jpg",
+          "label": "Sanctum Mukhamandapa",
+          "category": "idol",
+          "caption": "Carved gateway beneath Lord Krishna's silver-gilded shrine"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nilavilak%2Ca_tradition_lamp.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/009392022_Guruvayur_temple%2C_Kerala_024.jpg/250px-009392022_Guruvayur_temple%2C_Kerala_024.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "street"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sree_Padmanabhaswamy_Temple_night.jpg/960px-Sree_Padmanabhaswamy_Temple_night.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "evening"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662623/pexels-photo-35662623.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kukke_Shri_Subrahmanya_Temple_3.jpg/1920px-Kukke_Shri_Subrahmanya_Temple_3.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg",
+          "label": "Annual Utsav & Procession",
+          "caption": "Udupi Sri Krishna Matha & Kanakana Kindi — Annual Utsav, floating diyas & festive congregation",
+          "category": "festival"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Sri Madhvacharya pulled this glowing Saligrama child Krishna idol from a block of sacred Gopi Chandana aboard a storm-tossed Dwaraka ship! Uniquely, Krishna turns West toward devotees through the perforated Navagraha / Kanakana Kindi lattice.",
+        "popularLegends": "16th-century saint-poet Kanakadasa sang in tears behind the outer wall until Lord Krishna turned completely around 180 degrees and cracked the stone wall to grant him eternal darshan.",
+        "historicalDetails": "Managed continuously in two-year rotating turns (Paryaya) by the eight monastic Ashta Mathas established by Sri Madhvacharya around 1278 CE.",
+        "mythologyRefs": "Celebrated across Haridasa Dasa Sahitya (Purandaradasa & Kanakadasa kirtans) and Dvaita Vedanta heritage.",
+        "journeyTip": "Every evening pilgrims sit along Madhwa Sarovara tank steps before savoring traditional Udupi banana-leaf Anna Santarpane."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "M3WD97AuOJo",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "ocean-temple",
+      "ambientLabel": "Coastal Ocean Surf & Temple Bell",
+      "audioLinks": [
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
+          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
+          "youtubeId": "KRsbas2CzPQ",
+          "durationHint": "9 min",
+          "deityTag": "Karnataka Folk Theatre"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Achyutam Keshavam — Serene Krishna Bhajan",
+          "url": "https://www.youtube.com/watch?v=pzzPowh241o",
+          "youtubeId": "pzzPowh241o",
+          "durationHint": "5 min",
+          "deityTag": "Sri Krishna"
+        },
+        {
+          "kind": "podcast",
+          "title": "Udupi Kanakana Kindi — The Story & Dasa Heritage",
+          "url": "https://www.youtube.com/watch?v=HYaHmL_bMqg",
+          "youtubeId": "HYaHmL_bMqg",
+          "durationHint": "10 min",
+          "deityTag": "Udupi Balakrishna"
+        }
+      ],
+      "prasad": {
+        "title": "Udupi Anna Santarpane (Sattvik Banana-Leaf Feast), Chakkuli & Hayagreeva Maddi",
+        "details": "Unforgettable Udupi temple Annadana served cleanly on plantain leaves by Shivalli cooks—famous for Hayagreeva Maddi (bengal gram & jaggery-coconut fudge) and crispy Chakkuli."
+      },
+      "rituals": "Darshan through the 9-holed silver-plated Kanakana Kindi window, daily 14 Poojas from dawn Nirmalya to night Dolotsava inside the sanctum.",
+      "annualFestivals": "Paryaya Festival (biennial Jan 18 grand handover between the 8 Ashtamathas), Krishna Janmashtami Mosaru Kudike (pot-breaking), and Vitla Pindi.",
+      "culturalPractice": "Haridasa Dasa Sahitya songs ('Krishna Nee Begane Baro' by Vyasatirtha, Purandara Dasa & Kanakadasa) plus colorful coastal Yakshagana all-night dance drama.",
+      "mythology": {
+        "epicSource": "Dvaita Tradition & Sumadhva Vijaya",
+        "deityForm": "Balakrishna holding Churning Rod (Kudugolu) & Rope, facing West toward Kanakana Kindi",
+        "episode": "Madhwacharya rescued an idol encased in sacred Gopi Chandan clay from a storm-tossed Dwaraka ship; centuries later, Krishna turned 180 degrees from East to West to grant darshan through a cracked wall to humble devotee Kanakadasa."
+      },
+      "history": {
+        "ageApprox": "~740+ years (established 1278–1280 CE)",
+        "builtBy": "Dvaita Vedanta founder Sri Madhwacharya; 8 Ashtamathas rotated since Sri Vadiraja Swamiji's biennial Paryaya reform (~1522 CE)",
+        "historicalEvents": "Cradle of Udupi cuisine and Karnataka's Haridasa devotional music movement."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-3",
+      "stopNumber": 3,
+      "name": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi",
+      "location": "Karkala, Udupi District, Karnataka",
+      "deity": "Lord Bahubali (Jain Tirthankara Heritage)",
+      "lat": 13.2151,
+      "lng": 74.9963,
+      "use3DTerrain": false,
+      "elevationMeters": 81,
+      "seasonContext": "Single-rock granite hillock overlooking green Tulunadu palms",
+      "story": "Standing 42 feet tall atop a monolithic rocky hillock since 1432 CE, Karkala's serene granite Gommateshwara Bahubali is Karnataka's second-tallest Bahubali monolith, paired nearby with the mirror-symmetrical Chaturmukha Basadi.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gomateshwara_Statue%2C_Karkala.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "heritage",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gomateshwara_Statue%2C_Karkala.jpg",
+          "label": "42-ft Monolith Statue",
+          "category": "idol",
+          "caption": "Towering 1432 CE granite Bahubali monolith framed against coastal clouds"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Gomateshwara_statue_at_Karkala.jpg",
+          "label": "Sacred Lotus Feet",
+          "category": "interior",
+          "caption": "Close-up of the carved stone lotus pedestal adorned with red hibiscus flowers"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Udupi_Sri_krishna_matha_Temple_pond.jpg",
+          "label": "Coastal Heritage Tank",
+          "category": "exterior",
+          "caption": "Serene coastal Tulunadu temple courtyard atmosphere nearby"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shravanabelagola_Bahubali_wideframe.jpg",
+          "label": "Main Idol & Sanctum",
+          "caption": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi — Sanctum idol & Garbhagriha devotional focus",
+          "category": "idol"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Colossal_Gommateshwara_idol_of_Jainism_at_Vindhyagiri_Shravanabelagola_Karnataka.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Shravanbelgola_Gomateshvara_head_and_torso.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belur%2C_Chennakeshava_Temple_%289882102615%29.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kukke_Shri_Subrahmanya_Temple_3.jpg/1920px-Kukke_Shri_Subrahmanya_Temple_3.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Karkala — Sri Gommateshwara Bahubali & Chaturmukha Basadi — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Carved from a single fine-grained grey granite boulder, the 42-foot nude standing **Bahubali** displays calm meditation with climbing Madhavi vines twining around his arms and legs.",
+        "popularLegends": "Prince Bahubali defeated his elder brother Emperor Bharata in righteous restraint, realized the futility of worldly conquest, renounced his crown, and stood motionless in Kayotsarga penance until vines grew up his limbs.",
+        "historicalDetails": "Erected on February 13, 1432 CE by Bhairava Raja Veera Pandya Bhairarasa of the Santara/Kalasa-Karkala dynasty under Jain preceptor Lalitakirti.",
+        "mythologyRefs": "Celebrated in Adipurana and coastal Karnataka's grand 12-year Mahamastakabhisheka anointing cycle.",
+        "journeyTip": "Gentle rock-cut steps climb the smooth whaleback granite hill in under 10 minutes with wide resting ledges overlooking Karkala lake."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "M3WD97AuOJo",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "ocean-temple",
+      "ambientLabel": "Coastal Ocean Surf & Temple Bell",
+      "audioLinks": [
+        {
+          "kind": "dance-culture",
+          "title": "Belur & Halebidu Hoysala Temple Heritage & Dance Carvings",
+          "url": "https://www.youtube.com/watch?v=y9JRTeHF53c",
+          "youtubeId": "y9JRTeHF53c",
+          "durationHint": "12 min",
+          "deityTag": "Belur Chennakesava & Hoysaleswara"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
+          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
+          "youtubeId": "KRsbas2CzPQ",
+          "durationHint": "9 min",
+          "deityTag": "Karnataka Folk Theatre"
+        },
+        {
+          "kind": "podcast",
+          "title": "Journey Through the 108 Divya Deshams — Temple Stories",
+          "url": "https://www.youtube.com/watch?v=Cixu-UT3s6g",
+          "youtubeId": "Cixu-UT3s6g",
+          "durationHint": "22 min",
+          "deityTag": "108 Divya Deshams"
+        }
+      ],
+      "prasad": {
+        "title": "Karkala Chikki, Coconut Laddus & Panchamrit Tilak",
+        "details": "Freshly blessed dry coconut-jaggery laddus, cardamom Chikki, and saffron-sandal tilak distributed after daily Bahubali foot-abhishekam."
+      },
+      "rituals": "Daily morning Padapooja & Panchamrit anointing at the 42-foot granite feet of Bhagavan Bahubali plus peaceful Chaturmukha Basadi darshan.",
+      "annualFestivals": "Karkala Mahamastakabhisheka (12-year grand scaffolding anointing in milk, saffron, sugarcane & sandalwood) and Mahavir Jayanti.",
+      "culturalPractice": "Digambara Jain Stotra chanting and Tulunadu stone-carving heritage dating back 600 years.",
+      "mythology": {
+        "epicSource": "Jain Adipurana (Bhagavan Bahubali Kayotsarga)",
+        "deityForm": "42-ft Monolithic Bahubali & Four-Faced Tirthankaras at Chaturmukha Basadi",
+        "episode": "Son of first Tirthankara Rishabhanatha, Bahubali conquered worldly pride through non-violence and stood motionless in forest meditation."
+      },
+      "history": {
+        "ageApprox": "~594 years (consecrated February 13, 1432 CE)",
+        "builtBy": "Bhairava King Veera Pandya Bhairarasa of Kalasa-Karkala dynasty",
+        "historicalEvents": "Sculpted out of a single black-grey granite hillock; nearby Chaturmukha Basadi (1586 CE) features identical mirrored portals facing all 4 cardinal directions."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-4",
+      "stopNumber": 4,
+      "name": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple",
+      "location": "Sringeri, River Tunga Banks, Chikkamagaluru, Karnataka",
+      "deity": "Devi Sharadamba (Saraswati) & Sri Vidyashankara (Shiva)",
+      "lat": 13.4158,
+      "lng": 75.2528,
+      "use3DTerrain": true,
+      "elevationMeters": 672,
+      "seasonContext": "Crystal River Tunga & lush Malnad forest breeze cradling Adi Shankara's first Peetham",
+      "story": "Adi Shankaracharya's foremost Southern Dakshinamnaya Peetham beside the fish-filled River Tunga—uniting Goddess Sharadamba (Wisdom & Music) with the astronomical 12-zodiac-pillar Vidyashankara stone marvel.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Vidyashankara_Temple_at_Shringeri.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=GUPpT_U4Qnc",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "devi",
+        "shiva",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Vidyashankara_Temple_at_Shringeri.jpg",
+          "label": "Vidyashankara Temple",
+          "category": "exterior",
+          "caption": "14th-century Hoysala–Vijayanagara star-planned Vidyashankara shrine beside the Tunga"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Sringeri_Sharada_Peetham%2C_Sringeri%2C_Karnataka%2C_India_%282024%29.jpg",
+          "label": "Sharada Peetham Rajagopuram",
+          "category": "exterior",
+          "caption": "Towering colorful eastern gopuram welcoming pilgrims into Sringeri Matha"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Reliefs%2C_vimana_and_gopuram_of_Hindu_temples_at_the_Sringeri_Sharada_Peethan%2C_Advaita_monastery_Karnataka.jpeg",
+          "label": "Carved Zodiac Mandapam",
+          "category": "interior",
+          "caption": "Ornate sandstone pilasters and sculptured panels circling the Vidyashankara hall"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sringeritemple.jpg",
+          "label": "Exterior & Courtyard",
+          "caption": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple — Morning darshan view & architectural silhouette",
+          "category": "exterior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Horanadu_Temple_Entrance_%2832965363862%29.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/HoranaduAnnapurneswariTemple1.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belur%2C_Chennakeshava_Temple_%289882102615%29.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hoysaleswara_temple%2C_Halebidu.jpg/1280px-Hoysaleswara_temple%2C_Halebidu.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nilavilak%2Ca_tradition_lamp.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Sringeri — Sri Sharada Peetham & Vidyashankara Temple — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "In the **Sharadamba** sanctum gleams the golden seated Goddess of Learning installed originally in sandalwood by Adi Shankaracharya and replaced in gold by Sri Vidyaranya; beside Her rises the 1338 CE **Vidyashankara Temple** featuring 12 Rashi zodiac pillars!",
+        "popularLegends": "Here Adi Shankaracharya witnessed a cobra spreading its hood to shelter a pregnant frog from harsh sun along the Tunga riverbank—instantly recognizing this land of timeless peace and establishing his first Matha.",
+        "historicalDetails": "Founded in the 8th century CE by Adi Shankaracharya; Vidyashankara Temple (c. 1338–1357 CE) was built by Vijayanagara founders Harihara I and Bukka Raya I in honor of Guru Vidyatirtha, where dawn sunlight illuminates the exact monthly zodiac pillar.",
+        "mythologyRefs": "Sage Rishyasringa (son of Vibhandaka who led Putrakameshti Yaga in Valmiki Ramayana) gave Sringagiri (Rishyasringa-giri) its ancient Vedic name.",
+        "journeyTip": "Feed puffed rice to the fearless golden mahseer fish along Narasimha Vana bridge before joining evening Deeparadhana!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "GUPpT_U4Qnc",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "deity-hymn",
+          "title": "Dharmasthala, Horanadu & Sringeri Family Pilgrimage",
+          "url": "https://www.youtube.com/watch?v=GUPpT_U4Qnc",
+          "youtubeId": "GUPpT_U4Qnc",
+          "durationHint": "15 min",
+          "deityTag": "Sringeri & Horanadu Devi"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Aigiri Nandini Mahishasura Mardini Stotram",
+          "url": "https://www.youtube.com/watch?v=442ewPgXHQ0",
+          "youtubeId": "442ewPgXHQ0",
+          "durationHint": "8 min",
+          "deityTag": "Devi Shakti"
+        },
+        {
+          "kind": "podcast",
+          "title": "Himalayan Char Dham & Adi Shankaracharya Legacy Podcast",
+          "url": "https://www.youtube.com/watch?v=Fnir46ENxfg",
+          "youtubeId": "Fnir46ENxfg",
+          "durationHint": "19 min",
+          "deityTag": "Char Dham & Adi Shankara"
+        }
+      ],
+      "prasad": {
+        "title": "Sringeri Tirtha Prasada (Malnad Banana-Leaf Lunch), Panchakajjaya & Kumkum",
+        "details": "Hot Malnad lunch Annaprasada served cleanly beside River Tunga plus fragrant sesame-jaggery Panchakajjaya and red Kumkum blessed before Devi Sharadamba."
+      },
+      "rituals": "Daily Sri Chakra Archana, Chandi Parayana, golden chariot evening circumambulation (Teppotsava / Ratha on Fridays), and feeding river Tunga fish.",
+      "annualFestivals": "Sringeri Sharannavaratri (10 days of Royal Durbar & Rathotsava), Shankara Jayanti, and Vidyashankara Aradhana.",
+      "culturalPractice": "Vedic Krishna Yajurveda recitation, Carnatic Devi kritis, and Aksharabhyasa chalk-on-rice child learning initiation.",
+      "mythology": {
+        "epicSource": "Madhaviya Shankara Digvijaya & Ramayana (Rishyasringa Ashram)",
+        "deityForm": "Golden Seated Sri Sharadamba & 12-Pillar Astronomical Vidyashankara Lingam",
+        "episode": "Adi Shankaracharya saw a cobra shade a frog in labor beside the Tunga and knew this sacred riverbend radiates timeless harmony."
+      },
+      "history": {
+        "ageApprox": "Matha founded ~8th century CE (1,200+ yrs); Vidyashankara Stone Temple built c. 1338–1357 CE",
+        "builtBy": "Adi Shankaracharya; Vidyashankara built by Vijayanagara founders Harihara & Bukka Raya under Guru Vidyaranya",
+        "historicalEvents": "Guru Vidyaranya directly inspired the founding of the Vijayanagara Empire in 1336 CE; Sringeri's 12 zodiac pillars still align monthly with sunrise rays!"
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-5",
+      "stopNumber": 5,
+      "name": "Horanadu — Sri Annapoorneshwari Temple",
+      "location": "Horanadu, Bhadra River Valley, Chikkamagaluru, Karnataka",
+      "deity": "Devi Adishaktyatmaka Sri Annapoorneshwari",
+      "lat": 13.2764,
+      "lng": 75.3442,
+      "use3DTerrain": true,
+      "elevationMeters": 815,
+      "seasonContext": "Misty Malnad coffee-plantation ridges beside the quiet Bhadra river",
+      "story": "Famous across India as the temple where **no visitor ever leaves hungry**, Sri Annapoorneshwari stands draped in gleaming golden armor in the emerald Malnad hills—welcoming everyone to warm community Anna Prasada.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Horanadu_Temple_Entrance_%2832965363862%29.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=GUPpT_U4Qnc",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "devi",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Horanadu_Temple_Entrance_%2832965363862%29.jpg",
+          "label": "Malnad Entrance Gopuram",
+          "category": "exterior",
+          "caption": "Vibrant blue-and-carved gateway greeting devotees amid green Malnad hills"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/HoranaduAnnapurneswariTemple1.jpg",
+          "label": "Sanctum Archway & Crowds",
+          "category": "interior",
+          "caption": "Covered courtyard where families assemble gracefully before darshan & Annaprasada"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/HoranaduAnnapurneswariTemple.jpg/330px-HoranaduAnnapurneswariTemple.jpg",
+          "label": "Temple Steps & Lion Guardians",
+          "category": "scenic",
+          "caption": "Carved Yali lion pillars leading up into the elevated Horanadu courtyard"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Vidyashankara_Temple_at_Shringeri.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Horanadu — Sri Annapoorneshwari Temple — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Sringeri_Sharada_Peetham%2C_Sringeri%2C_Karnataka%2C_India_%282024%29.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Horanadu — Sri Annapoorneshwari Temple — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://tranquilterrain.com/content/uploads/2026/11/mullayanagiri-peak-aerial-1600x900.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Horanadu — Sri Annapoorneshwari Temple — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL0BobYYdqi0znE1x7SUqgz_Osould4wAG6lt2AwNejSVc_s0vCGIqWJoh7QzE5ncUKgezA5w2_d8colSc9dFYv6_XynGRjrpQhlYg_vTpgKcyb4Ks4dVSqyOxckVVSsNjVUh1b1ZKpww/s1600/mullayanagiri.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Horanadu — Sri Annapoorneshwari Temple — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dharmasthala_Temple%2C_Karnataka_%282025%29_10.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_10.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Horanadu — Sri Annapoorneshwari Temple — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kukke_Shri_Subrahmanya_Temple_3.jpg/1920px-Kukke_Shri_Subrahmanya_Temple_3.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Horanadu — Sri Annapoorneshwari Temple — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Horanadu — Sri Annapoorneshwari Temple — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "In the main sanctum stands golden-hued standing **Sri Annapoorneshwari Devi** holding conch, discus, Sri Chakra, and Devi's abhaya posture, consecrated by Sage Agastya and restored in 1973 by Dharmakartha Sri D.B. Venkatasubba Jois.",
+        "popularLegends": "Tradition relates that even Lord Brahma bowed here after Shiva sought food alms from Mother Annapoorna to show the world that no spiritual pursuit thrives without nourishment.",
+        "historicalDetails": "Maintained continuously by a single hereditary Dharmakartha lineage for over 400 years; its three-times-daily free Annadasoha serves every pilgrim regardless of background.",
+        "mythologyRefs": "Skanda Purana & Annapoorna Stotram honor Devi who grants both worldly nourishment and spiritual liberation.",
+        "journeyTip": "All male visitors wear traditional upper-cloth/dhoti comfort attire (shawls freely provided at gate) and enjoy fragrant Malnad payasam in the dining hall!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "GUPpT_U4Qnc",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "deity-hymn",
+          "title": "Dharmasthala, Horanadu & Sringeri Family Pilgrimage",
+          "url": "https://www.youtube.com/watch?v=GUPpT_U4Qnc",
+          "youtubeId": "GUPpT_U4Qnc",
+          "durationHint": "15 min",
+          "deityTag": "Sringeri & Horanadu Devi"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Aigiri Nandini Mahishasura Mardini Stotram",
+          "url": "https://www.youtube.com/watch?v=442ewPgXHQ0",
+          "youtubeId": "442ewPgXHQ0",
+          "durationHint": "8 min",
+          "deityTag": "Devi Shakti"
+        },
+        {
+          "kind": "podcast",
+          "title": "Himalayan Char Dham & Adi Shankaracharya Legacy Podcast",
+          "url": "https://www.youtube.com/watch?v=Fnir46ENxfg",
+          "youtubeId": "Fnir46ENxfg",
+          "durationHint": "19 min",
+          "deityTag": "Char Dham & Adi Shankara"
+        }
+      ],
+      "prasad": {
+        "title": "Horanadu Tri-Time Free Anna Prasada (Malnad Sambar, Payasam & Kesari)",
+        "details": "Renowned across Karnataka for serving wholesome, warm Malnad meals—steaming rice, pepper rasam, sambar, buttermilk & sweet payasam—three times a day to every single visitor free of cost."
+      },
+      "rituals": "Dawn Panchamrit Abhishekam, Golden Kavacha Darshan of Sri Annapoorneshwari, and Noon & Night Annadana Mahaprasada.",
+      "annualFestivals": "Akshaya Tritiya (Birth anniversary celebrations), Navaratri Utsavam & Rathotsava.",
+      "culturalPractice": "Collective Lalita Sahasranama, Annapoorna Ashtakam chanting & Malnad Yakshagana troupes.",
+      "mythology": {
+        "epicSource": "Skanda Purana & Annapoorna Ashtakam (Sage Agastya Installation)",
+        "deityForm": "Sri Adishaktyatmaka Annapoorneshwari wearing Golden Armor",
+        "episode": "Revered as the eternal Mother of Nourishment ensuring no devotee in the Malnad hills ever departs with an empty stomach."
+      },
+      "history": {
+        "ageApprox": "Ancestral shrine >400 years; present golden sanctum consecrated in 1973 CE",
+        "builtBy": "Maintained for 400+ years by hereditary Dharmakartha Jois family",
+        "historicalEvents": "Modern renovation completed by Dharmakartha Sri D.B. Venkatasubba Jois established round-the-clock hospitality throughout Bhadra valley."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-6",
+      "stopNumber": 6,
+      "name": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage)",
+      "location": "Belur, Hassan District, Karnataka",
+      "deity": "Vishnu / Sri Vijaya Narayana (Chennakesava)",
+      "lat": 13.1628,
+      "lng": 75.8606,
+      "use3DTerrain": false,
+      "elevationMeters": 979,
+      "seasonContext": "Crisp Deccan plateau sky over star-plan black soapstone carvings",
+      "story": "King Vishnuvardhana's 1117 CE chloritic schist masterpiece beside River Yagachi—famed for its mirror-smooth lathe-turned Narasimha Pillar, Gravity Pillar, and 42 exquisite Shilabalika bracket dancers.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=y9JRTeHF53c",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "vishnu",
+        "heritage",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
+          "label": "Chennakesava Courtyard & Gravity Pillar",
+          "category": "exterior",
+          "caption": "Golden granite Vijayanagara Rajagopuram and free-standing 42-ft Deepastambha standing purely by gravity"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belur%2C_Chennakeshava_Temple_%289882102615%29.jpg",
+          "label": "Star-Plan Soapstone Sanctum",
+          "category": "interior",
+          "caption": "Sculpted Hoysala stellar platform (Jagati) with miniature towers and elephant friezes"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/ChennaKeshava_Temple%2C_Belur.JPG",
+          "label": "Navaranga Mandapa Facade",
+          "category": "idol",
+          "caption": "Sacred entrance leading to the 9-ft smiling Vijaya Narayana black stone idol inside"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hoysaleswara_temple%2C_Halebidu.jpg/1280px-Hoysaleswara_temple%2C_Halebidu.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage) — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/An_entrance_into_the_Hoysaleshwara_temple_in_Halebidu.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage) — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hoysaleshwara_temple_in_Monsoon.JPG",
+          "label": "Evening & Night Lights",
+          "caption": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage) — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/12th-century_Narasimha_Vishnu_avatar_at_Shaivism_Hindu_temple_Hoysaleswara_arts_Halebidu_Karnataka_India.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage) — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Hampi_virupaksha_temple_sunrise.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage) — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Stone_Chariot%2CHampi.jpg/1280px-The_Stone_Chariot%2CHampi.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage) — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Vidyashankara_Temple_at_Shringeri.jpg",
+          "label": "Annual Utsav & Procession",
+          "caption": "Belur — Sri Chennakesava Temple (UNESCO Hoysala Heritage) — Annual Utsav, floating diyas & festive congregation",
+          "category": "festival"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Unlike Halebidu, Belur remains a **living active temple** where daily Vaikhanasa puja worships the stunning 9-foot four-armed **Chennakesava (Vijaya Narayana)** sculpted from a single glossy chloritic soapstone block.",
+        "popularLegends": "Legendary master sculptor **Jakanachari** carved Narasimha before his long-lost son Dankanachari pointed out a tiny cavity holding a frog and rainwater—causing Jakanachari to sculpt Kaidala to honor truth in stone craft.",
+        "historicalDetails": "Commissioned by Hoysala King **Vishnuvardhana** in 1117 CE (103 years to finish across 3 generations) celebrating the Hoysala victory over the Cholas at Talakad. Inscribed as a **UNESCO World Heritage Site in 2023**.",
+        "mythologyRefs": "Dashavatara, Ramayana & Mahabharata panels circle the lower plinth along with Queen Shantala Devi's classic Darpana Sundari dance brackets.",
+        "journeyTip": "Notice the 42-foot **Mahastambha** pillar in the front courtyard—carved in stone with zero foundation mortar, standing upright by pure center-of-gravity engineering!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "y9JRTeHF53c",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "temple-south",
+      "ambientLabel": "Sanctum Tanpura Drone & Temple Bells",
+      "audioLinks": [
+        {
+          "kind": "dance-culture",
+          "title": "Belur & Halebidu Hoysala Temple Heritage & Dance Carvings",
+          "url": "https://www.youtube.com/watch?v=y9JRTeHF53c",
+          "youtubeId": "y9JRTeHF53c",
+          "durationHint": "12 min",
+          "deityTag": "Belur Chennakesava & Hoysaleswara"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
+          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
+          "youtubeId": "KRsbas2CzPQ",
+          "durationHint": "9 min",
+          "deityTag": "Karnataka Folk Theatre"
+        },
+        {
+          "kind": "podcast",
+          "title": "Journey Through the 108 Divya Deshams — Temple Stories",
+          "url": "https://www.youtube.com/watch?v=Cixu-UT3s6g",
+          "youtubeId": "Cixu-UT3s6g",
+          "durationHint": "22 min",
+          "deityTag": "108 Divya Deshams"
+        }
+      ],
+      "prasad": {
+        "title": "Belur Puliogare, Sweet Pongal & Tulsi Tirtham",
+        "details": "Traditional Hoysala Vaishnava temple Puliogare, saffron Chakkera Pongal, and sweet coconut Panchamrit offered at the living Chennakesava sanctum."
+      },
+      "rituals": "Daily Vaikhanasa Agama Suprabhatham, Vishnu Sahasranama Archana, and Garuda Vahana evening circumambulation.",
+      "annualFestivals": "Belur Chaitra Car Festival (Rathotsava—largest chariot festival in Hassan district) & Vaikunta Ekadashi.",
+      "culturalPractice": "Classical Bharatanatyam recitals celebrating the 42 Shilabalika celestial bracket dancers carved above the pillars.",
+      "mythology": {
+        "epicSource": "Belapura Mahatmyam & Dashavatara Purana Friezes",
+        "deityForm": "Sri Vijaya Narayana (9-ft Smiling Black Soapstone Chennakesava)",
+        "episode": "King Vishnuvardhana commissioned this monument to celebrate both philosophical awakening under Sri Ramanujacharya and Hoysala sovereignty."
+      },
+      "history": {
+        "ageApprox": "909 years old (commissioned 1117 CE; completed over 103 years)",
+        "builtBy": "Hoysala Emperor Vishnuvardhana & master sculptors Dasoja, Chavana & Jakanachari heritage",
+        "historicalEvents": "Inscribed as a **UNESCO World Heritage Site** in September 2023 alongside Halebidu and Somanathapura."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-7",
+      "stopNumber": 7,
+      "name": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage)",
+      "location": "Halebidu (Dwarasamudra), Hassan District, Karnataka",
+      "deity": "Shiva (Twin Hoysaleswara & Shantaleswara Lingams)",
+      "lat": 13.2131,
+      "lng": 75.9942,
+      "use3DTerrain": false,
+      "elevationMeters": 960,
+      "seasonContext": "Green lakeside lawns circling the 12th-century Hoysala royal capital",
+      "story": "Formerly the gleaming Hoysala capital Dwarasamudra, Halebidu's twin-sanctum Hoysaleswara Temple holds 240 monumental wall sculptures of Shiva, Vishnu, and Devi without two identical panels anywhere.",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hoysaleswara_temple%2C_Halebidu.jpg/1280px-Hoysaleswara_temple%2C_Halebidu.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=fDZ-qDowuuE",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "shiva",
+        "heritage",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hoysaleswara_temple%2C_Halebidu.jpg/1280px-Hoysaleswara_temple%2C_Halebidu.jpg",
+          "label": "Twin Hoysaleswara Facade",
+          "category": "exterior",
+          "caption": "Broad star-shaped chloritic schist temple standing beside Dwarasamudra Lake"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/An_entrance_into_the_Hoysaleshwara_temple_in_Halebidu.jpg",
+          "label": "Carved Makara Torana Porch",
+          "category": "interior",
+          "caption": "Sculpted doorways guarded by ornate Hoysala dwarapalas & stepped miniature shrines"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/12th-century_Narasimha_Vishnu_avatar_at_Shaivism_Hindu_temple_Hoysaleswara_arts_Halebidu_Karnataka_India.jpg",
+          "label": "Narasimha Soapstone Relief",
+          "category": "idol",
+          "caption": "Extraordinarily intricate 12th-century soapstone wall carving showing filigree-like detail"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hoysaleshwara_temple_in_Monsoon.JPG",
+          "label": "Main Idol & Sanctum",
+          "caption": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage) — Sanctum idol & Garbhagriha devotional focus",
+          "category": "idol"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage) — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belur%2C_Chennakeshava_Temple_%289882102615%29.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage) — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/ChennaKeshava_Temple%2C_Belur.JPG",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage) — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Reliefs%2C_vimana_and_gopuram_of_Hindu_temples_at_the_Sringeri_Sharada_Peethan%2C_Advaita_monastery_Karnataka.jpeg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage) — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Stone_Chariot%2CHampi.jpg/1280px-The_Stone_Chariot%2CHampi.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage) — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Hampi_virupaksha_temple_sunrise.jpg",
+          "label": "Annual Utsav & Procession",
+          "caption": "Halebidu — Sri Hoysaleswara Temple (UNESCO Hoysala Heritage) — Annual Utsav, floating diyas & festive congregation",
+          "category": "festival"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Two side-by-side sanctums honor **Hoysaleswara** (King Vishnuvardhana) and **Shantaleswara** (Queen Shantala Devi), each faced by massive glossy monolithic black **Nandi** bulls inside open pillared pavilions.",
+        "popularLegends": "Artisans carved jewelry so finely into soft green-grey soapstone that hollow wrist bangles could be turned freely, earning the temple the nickname 'poetry carved in stone'.",
+        "historicalDetails": "Begun around 1121 CE by King Vishnuvardhana's minister Ketamalla and finished c. 1160 CE under Narasimha I; survived 14th-century raids and won **UNESCO World Heritage** status in 2023.",
+        "mythologyRefs": "Continuous friezes along the base depict 2,000+ elephants, Govardhanagiri Krishna, Arjuna's Fish Target, and Shiva dancing on Andhakasura.",
+        "journeyTip": "Hire an ASI licensed stone-art guide for 30 minutes along the outer Jagati terrace to spot tiny carvings of Ramayana scenes and musical dancers!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "fDZ-qDowuuE",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "temple-south",
+      "ambientLabel": "Sanctum Tanpura Drone & Temple Bells",
+      "audioLinks": [
+        {
+          "kind": "dance-culture",
+          "title": "Belur & Halebidu Hoysala Temple Heritage & Dance Carvings",
+          "url": "https://www.youtube.com/watch?v=y9JRTeHF53c",
+          "youtubeId": "y9JRTeHF53c",
+          "durationHint": "12 min",
+          "deityTag": "Belur Chennakesava & Hoysaleswara"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
+          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
+          "youtubeId": "KRsbas2CzPQ",
+          "durationHint": "9 min",
+          "deityTag": "Karnataka Folk Theatre"
+        },
+        {
+          "kind": "podcast",
+          "title": "Journey Through the 108 Divya Deshams — Temple Stories",
+          "url": "https://www.youtube.com/watch?v=Cixu-UT3s6g",
+          "youtubeId": "Cixu-UT3s6g",
+          "durationHint": "22 min",
+          "deityTag": "108 Divya Deshams"
+        }
+      ],
+      "prasad": {
+        "title": "Halebidu Tender Coconut, Local Banana & Hassan Ragi-Jaggery Treats",
+        "details": "Outside the protected ASI garden lawns, travelers savor fresh Malnad tender coconut water, sweet Yelakki bananas, and Hassan spice-roasted snacks."
+      },
+      "rituals": "Evening quiet circumambulation across the star-shaped Jagati terrace admiring twin monolithic Nandi mandapas.",
+      "annualFestivals": "Hoysala Mahotsava classical dance-music festival & Maha Shivaratri heritage illuminations.",
+      "culturalPractice": "Architectural stone artistry workshops & Bharatanatyam performances illuminating Dwarasamudra ruins.",
+      "mythology": {
+        "epicSource": "Mahabharata, Ramayana & Shiva Purana Friezes across 240 Outer Sculptures",
+        "deityForm": "Twin Shiva Lingams — Hoysaleswara & Shantaleswara",
+        "episode": "Every wall band illustrates Arjuna's swayamvara, Krishna lifting Govardhana, and Shiva's cosmic dances carved continuously in dark green-black schist."
+      },
+      "history": {
+        "ageApprox": "~905 years old (begun c. 1121 CE, finished c. 1160 CE)",
+        "builtBy": "Hoysala royal minister Ketamalla & sculptor Kedaroja under King Vishnuvardhana & Narasimha I",
+        "historicalEvents": "Named a **UNESCO World Heritage Site in 2023**—renowned globally for lathe-turned micro-filigree stonework."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-8",
+      "stopNumber": 8,
+      "name": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali",
+      "location": "Shravanabelagola, Hassan District, Karnataka",
+      "deity": "Bhagavan Gommateshwara Bahubali (58-ft World's Tallest Ancient Monolith)",
+      "lat": 12.8576,
+      "lng": 76.4876,
+      "use3DTerrain": false,
+      "elevationMeters": 925,
+      "seasonContext": "Ancient granite steps between Vindhyagiri & Chandragiri twin hills",
+      "story": "Rising 58.8 feet above Vindhyagiri Hill since 981 CE—visible miles across the Hassan plain—the serene smiling Gommateshwara Bahubali is humanity's largest free-standing ancient granite monolith.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shravanabelagola_Bahubali_wideframe.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=LKJ4eYLBMCk",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "heritage",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shravanabelagola_Bahubali_wideframe.jpg",
+          "label": "58-ft Vindhyagiri Monolith",
+          "category": "idol",
+          "caption": "Smiling Gommateshwara Bahubali visible from miles across Shravanabelagola valley"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Colossal_Gommateshwara_idol_of_Jainism_at_Vindhyagiri_Shravanabelagola_Karnataka.jpg",
+          "label": "Sanctuary Courtyard",
+          "category": "exterior",
+          "caption": "Pilgrims standing at the base of the colossal 10th-century monolith framed by granite pillared galleries"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Shravanbelgola_Gomateshvara_head_and_torso.jpg",
+          "label": "Mahamastakabhisheka Head & Torso",
+          "category": "festival",
+          "caption": "Golden turmeric and sandalwood anointing during the grand 12-year Mahamastakabhisheka festival"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gomateshwara_Statue%2C_Karkala.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Gomateshwara_statue_at_Karkala.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hoysaleswara_temple%2C_Halebidu.jpg/1280px-Hoysaleswara_temple%2C_Halebidu.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/1_massive_Nandi_Bull_sculpture_in_Lepakshi_India_2017.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sunset_View_point_hampi.jpg/3840px-Sunset_View_point_hampi.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Shravanabelagola — Vindhyagiri Gommateshwara Bahubali — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Carved around 981 CE from pale white-grey granite, **Bahubali** stands unadorned in tranquil Digambara meditation—soft smile untouched for over 1,040 winters and monsoons.",
+        "popularLegends": "Notice the stone **Gullakayi Ajji** statue nearby: when Chavundaraya's grand royal anointing vessels failed to wet the giant's toes due to pride, a poor old woman poured a small bitter-gourd pot of milk with pure humility and bathed the entire 58-foot figure!",
+        "historicalDetails": "Commissioned in **981 CE** by Western Ganga general & scholar **Chavundaraya**. Nearby Chandragiri Hill records Emperor **Chandragupta Maurya** arriving with Acharya Bhadrabahu around 300 BCE.",
+        "mythologyRefs": "Inscriptions in old Kannada, Tamil, Marathi, and Sanskrit on the pedestal date directly to 981 CE, making it a cornerstone of Indian epigraphy.",
+        "journeyTip": "Senior citizens can opt cleanly for comfortable chair-palanquins (**Doli**) up the 614 rock steps at early morning dawn before the granite warms up."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "LKJ4eYLBMCk",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "temple-south",
+      "ambientLabel": "Sanctum Tanpura Drone & Temple Bells",
+      "audioLinks": [
+        {
+          "kind": "dance-culture",
+          "title": "Belur & Halebidu Hoysala Temple Heritage & Dance Carvings",
+          "url": "https://www.youtube.com/watch?v=y9JRTeHF53c",
+          "youtubeId": "y9JRTeHF53c",
+          "durationHint": "12 min",
+          "deityTag": "Belur Chennakesava & Hoysaleswara"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
+          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
+          "youtubeId": "KRsbas2CzPQ",
+          "durationHint": "9 min",
+          "deityTag": "Karnataka Folk Theatre"
+        },
+        {
+          "kind": "podcast",
+          "title": "Journey Through the 108 Divya Deshams — Temple Stories",
+          "url": "https://www.youtube.com/watch?v=Cixu-UT3s6g",
+          "youtubeId": "Cixu-UT3s6g",
+          "durationHint": "22 min",
+          "deityTag": "108 Divya Deshams"
+        }
+      ],
+      "prasad": {
+        "title": "Shravanabelagola Dry Fruit Mishri, Coconut Barfi & Pure White Milk Tirtham",
+        "details": "Traditional pure-sattvik dry fruit sugar crystals, coconut-jaggery sweets, and Jain dining-hall simple vegetarian meals below Vindhyagiri Hill."
+      },
+      "rituals": "Daily Pada Abhishekam beneath the 58.8-ft feet and evening sunset lamp prayers facing Chandragiri Hill.",
+      "annualFestivals": "Mahamastakabhisheka (legendary 12-year global celebration anointing Bahubali with 1,008 pots of milk, saffron, turmeric, vermilion & flower showers) and Mahavir Jayanti.",
+      "culturalPractice": "Old Kannada Jain literary & choral traditions celebrating Adikavi Pampa, Ranna & Janna.",
+      "mythology": {
+        "epicSource": "Jain Mahapurana & Legend of Gullakayi Ajji's Humble Pot of Milk",
+        "deityForm": "58.8-ft Free-Standing Granite Monolith of Bhagavan Bahubali",
+        "episode": "Proves that pure selfless devotion outweighs royal pride—an elderly devotee's tiny pot of milk completed what Chavundaraya's royal pitchers could not."
+      },
+      "history": {
+        "ageApprox": "1,045 years old (consecrated 981 CE; Chandragiri traditions >2,300 yrs)",
+        "builtBy": "Western Ganga Minister & General Chavundaraya (architect Arishtanemi)",
+        "historicalEvents": "Features India's oldest surviving inscriptions recording Chandragupta Maurya and Chavundaraya across three ancient scripts."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-9",
+      "stopNumber": 9,
+      "name": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple",
+      "location": "Bandipur Range, Chamarajanagar District, Karnataka",
+      "deity": "Vishnu / Sri Santanagopala Venugopalaswamy (Flute-Playing Krishna)",
+      "lat": 11.7166,
+      "lng": 76.5446,
+      "use3DTerrain": true,
+      "elevationMeters": 1454,
+      "seasonContext": "Dreamy Nilgiri clouds drifting right through temple courtyard at 1,454m",
+      "story": "Bandipur's highest misty peak (1,454m) crowns a serene 700-year-old Hoysala courtyard of flute-playing Krishna—where cool clouds literally float past the red-and-white striped Prakara walls year-round.",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Himavad_Gopalaswamy_Temple025.jpg/1280px-Himavad_Gopalaswamy_Temple025.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "vishnu",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Himavad_Gopalaswamy_Temple025.jpg/1280px-Himavad_Gopalaswamy_Temple025.jpg",
+          "label": "Cloud-Wrapped Courtyard",
+          "category": "scenic",
+          "caption": "Soft monsoon and winter fog swirling across the hilltop Venugopalaswamy temple lawn"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2005-himavad-gopalaswamy.jpg/1280px-2005-himavad-gopalaswamy.jpg",
+          "label": "Dravida Striped Ramparts",
+          "category": "exterior",
+          "caption": "Classic red-and-white Chola–Hoysala boundary wall perched atop Nilgiri grassy ridges"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Temple_%40_Gopal_swami_betta_-_panoramio.jpg",
+          "label": "Golden Hilltop Gopuram",
+          "category": "interior",
+          "caption": "Tiered Gopuram entrance framing Krishna's flute-playing black stone sanctum"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Talakaveri_Temple%2C_Talacauvery_and_surroundings_%2836%29.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Talakaveri_areal_view.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://tranquilterrain.com/content/uploads/2026/11/mullayanagiri-peak-aerial-1600x900.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Thirunelli_Temple%2C_Brahmagiri_2007.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Gopuram_of_the_Ranganathaswamy_Temple%2C_Srirangapatna_Karnataka_India.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sri_Ranganatha_Swamy_Temple_Srirangam.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Hampi_virupaksha_temple_sunrise.jpg",
+          "label": "Annual Utsav & Procession",
+          "caption": "Himavad Gopalaswamy Betta — Cloud-Capped Venugopalaswamy Temple — Annual Utsav, floating diyas & festive congregation",
+          "category": "festival"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Worships four-handed **Sri Venugopalaswamy** playing the enchanting bamboo flute flanked by Rukmini and Satyabhama; tradition notes tiny miraculous drops of moisture condensing around the idol's shoulders even on sunny days!",
+        "popularLegends": "Legend tells that **Sage Agastya** performed intense penance atop this misty hill, after which Lord Vishnu blessed the peak with perpetual fog ('Himavad') and never-drying sacred ponds.",
+        "historicalDetails": "Original temple credited to Chola King **Karikala Chola** and richly expanded by Hoysala King **Ballala III** (~1315 CE) and the Wodeyar kings of Mysuru.",
+        "mythologyRefs": "Protected inside the Bandipur Tiger Reserve ecological buffer; private cars park cleanly at foothills while zero-pollution KSRTC shuttle buses glide peacefully to the summit!",
+        "journeyTip": "Carry a warm shawl even in April! KSRTC hill shuttles drop pilgrims right beside the courtyard arch with virtually zero steep stair climbing."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "M3WD97AuOJo",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Kukke, Dharmasthala, Udupi, Sringeri & Horanadu Temple Journey",
+          "url": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+          "youtubeId": "M3WD97AuOJo",
+          "durationHint": "18 min",
+          "deityTag": "Coastal & Malnad Shrines"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "podcast",
+          "title": "Kerala Temples & Nalambalam Tradition — Heritage Guide",
+          "url": "https://www.youtube.com/watch?v=5X_cMif5qPM",
+          "youtubeId": "5X_cMif5qPM",
+          "durationHint": "21 min",
+          "deityTag": "Kerala Heritage"
+        }
+      ],
+      "prasad": {
+        "title": "Hilltop Sweet Pongal, Puliogare & Chilled Mist Tulsi Water",
+        "details": "Warm spiced Karnataka Puliogare, ghee Pongal & hot milk-ginger kashaya appreciated in the chilly 1,454m summit breeze."
+      },
+      "rituals": "Dawn Suprabhata Puja to flute-playing Venugopalaswamy inside the mist-filled courtyard before evening gate closure ( Bandipur wildlife hours).",
+      "annualFestivals": "Gokulashtami (Janmashtami), Vaikunta Ekadashi & Rathotsava.",
+      "culturalPractice": "Haridasa Krishna bhajans echoing across forested Bandipur slopes.",
+      "mythology": {
+        "epicSource": "Agastya Samhita & Sthala Purana of Kamalachalapuri (Himavad Hill)",
+        "deityForm": "Four-Armed Venugopalaswamy Krishna with Flute, Rukmini & Satyabhama",
+        "episode": "Sage Agastya meditated here asking Krishna to eternally wrap this sacred ridge in cool benevolent mist."
+      },
+      "history": {
+        "ageApprox": "~710+ years (present Hoysala-Chola structure c. 1315 CE)",
+        "builtBy": "Chola King Karikala & expanded by Hoysala King Ballala III and Mysuru Wodeyars",
+        "historicalEvents": "Surrounded by Bandipur National Park; peaceful zero-emission electric/KSRTC hill shuttles preserve clean air for wildlife & senior pilgrims."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-10",
+      "stopNumber": 10,
+      "name": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride",
+      "location": "Ranganathittu (near Srirangapatna), Mandya, Karnataka",
+      "deity": "River Kaveri Heritage Sanctuary & Bird Islands",
+      "lat": 12.4244,
+      "lng": 76.6563,
+      "use3DTerrain": false,
+      "elevationMeters": 698,
+      "seasonContext": "Quiet morning rowboats gliding past granite Kaveri islands & painted storks",
+      "story": "Just minutes from Adi Ranga Srirangapatna, rowboats glide quietly across Kaveri's six emerald river islets framed by nesting pelicans, painted storks, spoonbills, and basking mugger crocodiles.",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg/1280px-Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+      "isJourneyHighlight": true,
+      "tags": [
+        "scenic-journey",
+        "river-sea"
+      ],
+      "gallery": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg/1280px-Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg",
+          "label": "Kaveri Granite Islands",
+          "category": "scenic",
+          "caption": "Mirror-still emerald Kaveri river channels winding between bird-nesting islets"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Spot-billed_Pelican_Rising_Flight_Ranganathittu_Feb24_D72_26266.jpg",
+          "label": "Spot-Billed Pelican in Flight",
+          "category": "exterior",
+          "caption": "Majestic spot-billed pelican gliding over Kaveri waters beside Sri Ranganatha's islands"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Entrance_to_Ranganathittu_Bird_Sanctuary_%2813451265464%29.jpg",
+          "label": "Sanctuary Gateway",
+          "category": "interior",
+          "caption": "Sculpted wooden archway welcoming families to the riverbank bird sanctuary"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Gopuram_of_the_Ranganathaswamy_Temple%2C_Srirangapatna_Karnataka_India.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ranganathaswamy_Temple%2C_Srirangapatna_Karnataka_India_including_Rama_and_Krishna.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Shivanasamudra_Falls_%28August_2018%29_2.jpg/1280px-Shivanasamudra_Falls_%28August_2018%29_2.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Thalakkaveri_Temple%2C_Karnataka.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Zangdopelri_Temple_of_Namdroling_Monastery_in_2005.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Himavad_Gopalaswamy_Temple025.jpg/1280px-Himavad_Gopalaswamy_Temple025.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sunset_View_point_hampi.jpg/3840px-Sunset_View_point_hampi.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Ranganathittu Bird Sanctuary & Sacred Kaveri Boat Ride — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Named directly after **Sri Ranganathaswamy** of adjacent Srirangapatna—sharing the exact same protective Kaveri river islands created centuries ago by Mysuru's 1646 weir.",
+        "popularLegends": "Ornithologist **Dr. Salim Ali** was amazed in 1940 by how a tiny Kaveri flood island hosted thousands of nesting storks and ibises from Siberia and across India, prompting Maharaja Krishnaraja Wadiyar IV to protect it!",
+        "historicalDetails": "Declared Karnataka's largest bird sanctuary in 1940 and honored internationally as a protected **Ramsar Wetland Site** in 2022.",
+        "mythologyRefs": "Part of the sacred Kaveri Tirunadi heritage linking Adi Ranga Srirangapatna directly down toward Shivanasamudra.",
+        "journeyTip": "Gentle covered canopy boats depart every 15 minutes from smooth lakeside steps—ideal peaceful morning outing paired with Srirangapatna darshan!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "M3WD97AuOJo",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "river-ghat",
+      "ambientLabel": "Sacred River Rapids & Evening Bells",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Kukke, Dharmasthala, Udupi, Sringeri & Horanadu Temple Journey",
+          "url": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+          "youtubeId": "M3WD97AuOJo",
+          "durationHint": "18 min",
+          "deityTag": "Coastal & Malnad Shrines"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "podcast",
+          "title": "Kerala Temples & Nalambalam Tradition — Heritage Guide",
+          "url": "https://www.youtube.com/watch?v=5X_cMif5qPM",
+          "youtubeId": "5X_cMif5qPM",
+          "durationHint": "21 min",
+          "deityTag": "Kerala Heritage"
+        }
+      ],
+      "prasad": {
+        "title": "Srirangapatna-Style Kaveri Puliogare, Tender Coconut & Sugarcane Juice",
+        "details": "Refreshing roadside Mandya sugarcane juice, fresh tender coconuts, and Adi Ranga Puliogare stops paired with morning boat rides."
+      },
+      "rituals": "Quiet sunrise boat circumambulation of the six emerald Kaveri bird islets honoring Mother Kaveri.",
+      "annualFestivals": "Aadi Perukku river celebration & Winter Migratory Bird Season (Dec–March).",
+      "culturalPractice": "Mysuru wildlife conservation heritage spearheaded by ornithologist Dr. Salim Ali.",
+      "mythology": {
+        "epicSource": "Kaveri Mahatmyam & Adi Ranga Srirangapatna River Heritage",
+        "deityForm": "Sacred Islands of Mother Kaveri protecting migratory storks & pelicans",
+        "episode": "Mother Kaveri nourishes both Adi Ranga temple islands and vibrant wetland sanctuaries side by side."
+      },
+      "history": {
+        "ageApprox": "1646 CE Kaveri weir formed the islets; declared sanctuary in 1940 & Ramsar Wetland in 2022",
+        "builtBy": "Maharaja Kanteerava Narasaraja Wadiyar weir; protected at Dr. Salim Ali's urging under Krishnaraja Wadiyar IV",
+        "historicalEvents": "International Ramsar Convention Wetland site hosting breeding colonies of painted storks, pelicans & spoonbills."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-11",
+      "stopNumber": 11,
+      "name": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi",
+      "location": "Lepakshi, Sri Sathya Sai District, Andhra Pradesh (2 hrs N of Bengaluru)",
+      "deity": "Shiva / Sri Veerabhadra & Colossal Monolithic Nandi",
+      "lat": 13.8038,
+      "lng": 77.6094,
+      "use3DTerrain": false,
+      "elevationMeters": 608,
+      "seasonContext": "Sunlit granite boulders, ceiling frescoes & the mystery of the floating pillar",
+      "story": "An easy 2-hour drive north from Bengaluru hides the Vijayanagara wonder atop Kurma Saila tortoise hill: a gravity-defying **Hanging Pillar**, a 27-ft monolithic **Nandi Bull**, a 7-hooded Nagalinga, and vibrant 16th-century ceiling frescoes.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/1_massive_Nandi_Bull_sculpture_in_Lepakshi_India_2017.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=6m2X_IkpXcQ",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "shiva",
+        "heritage",
+        "ramayana",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/1_massive_Nandi_Bull_sculpture_in_Lepakshi_India_2017.jpg",
+          "label": "Colossal Monolithic Nandi (Basavanna)",
+          "category": "idol",
+          "caption": "15-foot-high, 27-foot-long single-granite Nandi bull facing Lepakshi temple 200m away"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Front_side_of_Veerabhadra_Temple%2C_Lepakshi.jpg",
+          "label": "Natya Mandapa Courtyard",
+          "category": "interior",
+          "caption": "Vijayanagara carved granite pillars housing the famous Hanging Pillar"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Veerabhadra_Temple_Tower.JPG",
+          "label": "Veerabhadra Shikara",
+          "category": "exterior",
+          "caption": "Tiered 16th-century Dravida vimana crowning Kurma Saila hill"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Nandi_Lepakshi_Temple_Hindupur_10.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Hampi_virupaksha_temple_sunrise.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Stone_Chariot%2CHampi.jpg/1280px-The_Stone_Chariot%2CHampi.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/View_of_Hazara_Rama_temple_in_Hampi.JPG",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1733805569204-41768c7d8c0f?fm=jpg&q=60&w=1600&auto=format&fit=crop",
+          "label": "Evening & Night Lights",
+          "caption": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Night_view_of_Srisailam_Temple_South_Gopuram.jpg/1280px-Night_view_of_Srisailam_Temple_South_Gopuram.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/SkhtGopuramNight.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Lepakshi — Sri Veerabhadra Temple, Hanging Pillar & Giant Nandi — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Inside the dark sanctum stands fierce yet graceful **Sri Veerabhadra Swamy**, while the open-air outer rock shrine protects a mammoth natural **Shiva Lingam coiled by a seven-hooded granite Naga** sculpted overnight folklore says!",
+        "popularLegends": "In **Valmiki Ramayana**, dying eagle king **Jatayu** fell on this hill fighting Ravana; Lord Rama tenderly whispered **'Le Pakshi!'** ('Rise, O Bird!')—giving the town its eternal name! Also slide a thin cotton shawl cleanly underneath the famous floating pillar inside the Mukhamandapa!",
+        "historicalDetails": "Built c. **1530–1540 CE** by royal treasurers **Virupanna & Veeranna** during Vijayanagara Emperor Achyuta Deva Raya's reign; famous for Asia's finest Vijayanagara mural ceiling paintings!",
+        "mythologyRefs": "Walk over to the open rock slab displaying **Goddess Sita's giant footprint** never drying with spring water inside the courtyard.",
+        "journeyTip": "Smooth level granite slabs across the entire complex make Lepakshi effortless and thrilling for senior visitors on a relaxed morning Bengaluru drive."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "6m2X_IkpXcQ",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "temple-south",
+      "ambientLabel": "Sanctum Tanpura Drone & Temple Bells",
+      "audioLinks": [
+        {
+          "kind": "podcast",
+          "title": "Lepakshi Veerabhadra Hanging Pillar & Ramayana Jatayu Story",
+          "url": "https://www.youtube.com/watch?v=6m2X_IkpXcQ",
+          "youtubeId": "6m2X_IkpXcQ",
+          "durationHint": "10 min",
+          "deityTag": "Sri Veerabhadra & Jatayu"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Shiva Tandava Stotram — Majestic Chanting",
+          "url": "https://www.youtube.com/watch?v=GpE3ks7lfBU",
+          "youtubeId": "GpE3ks7lfBU",
+          "durationHint": "6 min",
+          "deityTag": "Lord Shiva"
+        },
+        {
+          "kind": "podcast",
+          "title": "Ramayana Sacred Geography — Chitrakoot to Rameswaram Story",
+          "url": "https://www.youtube.com/watch?v=az2N6vZvIUA",
+          "youtubeId": "az2N6vZvIUA",
+          "durationHint": "26 min",
+          "deityTag": "Ramayana Kshetras"
+        }
+      ],
+      "prasad": {
+        "title": "Lepakshi Pulihora, Sweet Boondi Laddu & Groundnut Chikki",
+        "details": "Rayalaseema spicy mustard Pulihora, dry groundnut-jaggery Chikki, and cardamom Laddus served along Kurma Saila courtyard."
+      },
+      "rituals": "Rudrabhishekam inside Veerabhadra sanctum, walking round the open-air 7-hooded granite Nagalinga, and passing fabric below the Hanging Pillar.",
+      "annualFestivals": "Maha Shivaratri Brahmotsavam & Karthika Masam Deepotsavam.",
+      "culturalPractice": "Famous Andhra **Lepakshi GI Handicrafts & Kalamkari mural heritage** inspired directly by the temple's 16th-century ceiling paintings and sari border motifs!",
+      "mythology": {
+        "epicSource": "Valmiki Ramayana ('Le Pakshi' Jatayu) & Skanda Purana",
+        "deityForm": "Sri Veerabhadra Swamy, Monolithic Nandi & 7-Hooded Nagalinga",
+        "episode": "Wounded defending Devi Sita from Ravana, Jatayu fell here where Sri Rama compassionately blessed him ('Le Pakshi — Rise, O Bird')."
+      },
+      "history": {
+        "ageApprox": "~490 years old (built c. 1530–1540 CE)",
+        "builtBy": "Royal brothers Virupanna & Veeranna (Vijayanagara treasurers under Emperor Achyuta Deva Raya)",
+        "historicalEvents": "Features India's largest monolithic Nandi (15x27 ft) and 69 out of 70 pillars—famous globally for the floating Hanging Pillar & unfaded natural-pigment Vijayanagara frescoes."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-12",
+      "stopNumber": 12,
+      "name": "Kukke Sri Subramanya Swamy Temple",
+      "location": "Subramanya, Kumaradhara Riverbank, Dakshina Kannada, Karnataka",
+      "deity": "Lord Subramanya (Karthikeya) & Vasuki Serpent Lord",
+      "lat": 12.6626,
+      "lng": 75.6161,
+      "use3DTerrain": true,
+      "elevationMeters": 140,
+      "seasonContext": "Towering Kumara Parvata jungle peak framed behind vibrant temple gopurams",
+      "story": "Nestled beneath the dramatic green escarpment of Kumara Parvata along the Kumaradhara River, Kukke Subramanya is India's foremost kshetra honoring **Lord Subramanya & Serpent King Vasuki** together.",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kukke_subramanya_swamy_temple%2C_karnataka..JPG/3840px-Kukke_subramanya_swamy_temple%2C_karnataka..JPG",
+      "videoUrl": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "shiva",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kukke_subramanya_swamy_temple%2C_karnataka..JPG/3840px-Kukke_subramanya_swamy_temple%2C_karnataka..JPG",
+          "label": "Subramanya Temple & Kumara Parvata",
+          "category": "exterior",
+          "caption": "Colorful gopuram and festival wooden chariot dwarfed by steep Western Ghats mountains"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kukke_Shri_Subrahmanya_Temple_3.jpg/1920px-Kukke_Shri_Subrahmanya_Temple_3.jpg",
+          "label": "Twilight Peak & Sanctum",
+          "category": "evening",
+          "caption": "Dusk lights glowing against the misty dark rainforest ridge of Pushpagiri–Kumara Parvata"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kukke_Subramanya_Swami.jpg",
+          "label": "Garuda Pillar Courtyard",
+          "category": "interior",
+          "caption": "Broad hall featuring the protective silver-plated Garuda Stambha column inside"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kukke_Subramanya_Temple.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Kukke Sri Subramanya Swamy Temple — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Kukke Sri Subramanya Swamy Temple — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dharmasthala_1.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Kukke Sri Subramanya Swamy Temple — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Sringeri_Sharada_Peetham%2C_Sringeri%2C_Karnataka%2C_India_%282024%29.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Kukke Sri Subramanya Swamy Temple — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Horanadu_Temple_Entrance_%2832965363862%29.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Kukke Sri Subramanya Swamy Temple — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Udupi_Sri_krishna_matha_Temple_pond.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Kukke Sri Subramanya Swamy Temple — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Kukke Sri Subramanya Swamy Temple — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Uniquely, a silver-plated **Garuda Stambha** stands between devotees and the main sanctum to shield visitors from the fiery breath of serpent king **Vasuki**, who sits protected beneath Lord Subramanya's upper pedestal alongside Adi Sesha.",
+        "popularLegends": "After vanquishing Tarakasura, Lord Kartikeya washed His Vel spear in the sacred **Kumaradhara River** and married Devasena here, granting safe sanctuary to Vasuki inside Kukke's Biladwara caves.",
+        "historicalDetails": "Adi Shankaracharya visited Kukke in the 8th century and stayed here composing **'Subrahmanya Bhujangam'**! Seven historic wooden boxes (Kukke) holding sacred texts gave the village its name.",
+        "mythologyRefs": "Skanda Purana Sahyadri Khanda reveres Kukke as one of the seven Sapta Mukti Kshetras created along Parashurama Kshetra.",
+        "journeyTip": "Before entering the inner courtyard, devotees take a brief dip along Kumaradhara ghat and marvel at the immense **Brahmaratha** festival chariot!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "M3WD97AuOJo",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Kukke, Dharmasthala, Udupi, Sringeri & Horanadu Temple Journey",
+          "url": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+          "youtubeId": "M3WD97AuOJo",
+          "durationHint": "18 min",
+          "deityTag": "Coastal & Malnad Shrines"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Shiva Tandava Stotram — Majestic Chanting",
+          "url": "https://www.youtube.com/watch?v=GpE3ks7lfBU",
+          "youtubeId": "GpE3ks7lfBU",
+          "durationHint": "6 min",
+          "deityTag": "Lord Shiva"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
+          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
+          "youtubeId": "KRsbas2CzPQ",
+          "durationHint": "9 min",
+          "deityTag": "Karnataka Folk Theatre"
+        },
+        {
+          "kind": "podcast",
+          "title": "Story & Significance of the 12 Sacred Jyotirlingas",
+          "url": "https://www.youtube.com/watch?v=Z5673gVQU78",
+          "youtubeId": "Z5673gVQU78",
+          "durationHint": "24 min",
+          "deityTag": "12 Jyotirlingas"
+        }
+      ],
+      "prasad": {
+        "title": "Kukke Mrittika (Sacred Anthill Earth Prasad), Panchakajjaya & Banana-Leaf Annaprasada",
+        "details": "Unique sanctified ant-hill soil (**Mrittika Prasada**), banana-coconut Panchakajjaya, and delicious hot temple lunches served along Kumaradhara ghat."
+      },
+      "rituals": "Sarpa Samskara, Ashlesha Bali (morning Naga worship), Abhishekam behind the silver-plated Garuda Pillar, and feeding sacred temple elephants.",
+      "annualFestivals": "Champa Shashti (massive November–December Ratha festival pulling the towering Brahmaratha chariot) & Subramanya Shashti.",
+      "culturalPractice": "Tulu-Kannada **Nagamandala** spiral rangoli sacred dance-rituals & Adi Shankaracharya's Subramanya Bhujanga recitals.",
+      "mythology": {
+        "epicSource": "Skanda Purana (Kumaradhara Mahatmya) & Adi Shankaracharya's Subrahmanya Bhujangam",
+        "deityForm": "Lord Subramanya sheltering Vasuki inside the Sanctum",
+        "episode": "Garuda halted pursuit of Serpent King Vasuki here out of devotion to Subramanya; to this day, the silver Garuda Pillar guards devotees from Vasuki's fiery breath."
+      },
+      "history": {
+        "ageApprox": ">1,200+ years sacred tradition (visited by Adi Shankaracharya c. 8th century; expanded under Vijayanagara & Keladi Kings)",
+        "builtBy": "Ancient Tulunadu kings, Madhwa saints (Sri Vishnutirtha) & local temple trusts",
+        "historicalEvents": "Adi Shankaracharya composed the 33-verse 'Subrahmanya Bhujangam' right inside this valley."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-13",
+      "stopNumber": 13,
+      "name": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill",
+      "location": "Dharmasthala, Netravati Valley, Dakshina Kannada, Karnataka",
+      "deity": "Shiva (Sri Manjunatha Lingam) & Dharma Daivas",
+      "lat": 12.9442,
+      "lng": 75.3775,
+      "use3DTerrain": true,
+      "elevationMeters": 145,
+      "seasonContext": "Terraced coastal roofs gleaming with spotless lamps, hospitality & charity",
+      "story": "An extraordinary beacon of **Dharma & interfaith harmony**: Shiva Lingam Manjunatha is worshipped daily by Madhva Vaishnava priests inside a shrine administered by the hereditary Jain **Heggade** family—feeding 50,000+ pilgrims daily in spotless Annapoorna hall!",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=GUPpT_U4Qnc",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "shiva",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_04.jpg",
+          "label": "Malnad-Coastal Sanctum Roof",
+          "category": "exterior",
+          "caption": "Distinctive whitewashed red-tiled layered Tulunadu temple facade"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dharmasthala_Temple%2C_Karnataka_%282025%29_10.jpg/1280px-Dharmasthala_Temple%2C_Karnataka_%282025%29_10.jpg",
+          "label": "Badinade Entrance Courtyard",
+          "category": "interior",
+          "caption": "Welcoming colonnaded pillared hall leading smoothly toward golden sanctum doors"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dharmasthala_1.jpg",
+          "label": "Traditional Pilgrim Courtyard",
+          "category": "street",
+          "caption": "Bustling clean temple courtyard before free Annapoorna community feast & museum visit"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kukke_subramanya_swamy_temple%2C_karnataka..JPG/3840px-Kukke_subramanya_swamy_temple%2C_karnataka..JPG",
+          "label": "Interiors & Mandapam",
+          "caption": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kukke_Shri_Subrahmanya_Temple_3.jpg/1920px-Kukke_Shri_Subrahmanya_Temple_3.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gomateshwara_Statue%2C_Karkala.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/HoranaduAnnapurneswariTemple1.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Sringeri_Sharada_Peetham%2C_Sringeri%2C_Karnataka%2C_India_%282024%29.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Udupi_Sri_Krishna_Matha_Temple.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Dharmasthala — Sri Manjunatheshwara Temple & Bahubali Hill — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Worships **Lord Manjunatha (Shiva Lingam)** brought miraculously from Kadri Mangalore by Annappa Panjurli Daiva, beside Goddess Ammanavaru and the four protective Dharma Daivas (**Kalarahu, Kalarkayi, Kumaraswamy & Kanyakumari**).",
+        "popularLegends": "Four celestial Dharma Daivas appeared to hospitable chieftain **Birmanna Pergade** and wife Ammu Ballalthi 800 years ago, requesting they turn their home **Kuduma** into an eternal abode of charity, truth, and justice—named Dharmasthala.",
+        "historicalDetails": "Administered continuously for over **21 generations** by the Pergade / Veerendra Heggade lineage; across the courtyard rises a 39-ft monolithic Bahubali statue sculpted in 1973 and a renowned Vintage Car & Heritage Museum.",
+        "mythologyRefs": "Even Karnataka High Court history respects the sacred ancestral oath at Dharmasthala's Nelleyadi Beedu where justice and charity meet.",
+        "journeyTip": "Don't miss the **Annapoorna Dining Hall**—cleanly serving hot sambar rice, payasam & buttermilk to thousands effortlessly on continuous shifts!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "GUPpT_U4Qnc",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Kukke, Dharmasthala, Udupi, Sringeri & Horanadu Temple Journey",
+          "url": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+          "youtubeId": "M3WD97AuOJo",
+          "durationHint": "18 min",
+          "deityTag": "Coastal & Malnad Shrines"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Shiva Tandava Stotram — Majestic Chanting",
+          "url": "https://www.youtube.com/watch?v=GpE3ks7lfBU",
+          "youtubeId": "GpE3ks7lfBU",
+          "durationHint": "6 min",
+          "deityTag": "Lord Shiva"
+        },
+        {
+          "kind": "dance-culture",
+          "title": "Udupi Coastal Yakshagana — Traditional Dance Drama",
+          "url": "https://www.youtube.com/watch?v=KRsbas2CzPQ",
+          "youtubeId": "KRsbas2CzPQ",
+          "durationHint": "9 min",
+          "deityTag": "Karnataka Folk Theatre"
+        },
+        {
+          "kind": "podcast",
+          "title": "Story & Significance of the 12 Sacred Jyotirlingas",
+          "url": "https://www.youtube.com/watch?v=Z5673gVQU78",
+          "youtubeId": "Z5673gVQU78",
+          "durationHint": "24 min",
+          "deityTag": "12 Jyotirlingas"
+        }
+      ],
+      "prasad": {
+        "title": "Annapoorna 50,000-Pilgrim Daily Feast, Appam & Tulunadu Kashaya",
+        "details": "Famous across India for spotless **Annapoorna Dining Hall** serving piping-hot rice, sambar, buttermilk & sweet payasam daily to 50,000+ visitors, plus spicy herbal night Kashaya."
+      },
+      "rituals": "Madhva Vaishnava priests performing daily Manjunatha Rudrabhishekam while Jain trustees oversee Dharma charity & Lakshadeepa lights.",
+      "annualFestivals": "Dharmasthala **Lakshadeepa** (November–December Sarva Dharma Conference & 100,000 lamps), Maha Shivaratri Padayatra (walkers from across Karnataka!).",
+      "culturalPractice": "Annual All-Religions Conference (Sarva Dharma Sammelana), Yakshagana Bayalata, and rural heritage museum preservation.",
+      "mythology": {
+        "epicSource": "Tulunadu Daiva Oral Heritage & Dharma-Manjunatha Tradition",
+        "deityForm": "Sri Manjunatha Shiva Lingam united with the Four Dharma Daivas",
+        "episode": "Dharma Daivas stayed at Kuduma under Pergade's oath of eternal hospitality—proving faith transcends sectarian walls."
+      },
+      "history": {
+        "ageApprox": "~800 years unbroken hereditary stewardship (21 generations of Heggade family)",
+        "builtBy": "Birmanna Pergade & Ammu Ballalthi lineage; modernized cleanly under Padma Vibhushan Dr. D. Veerendra Heggade",
+        "historicalEvents": "A living global model of interfaith harmony: Jain custodianship, Vaishnava priests, and Shiva Lingam worship serving millions."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-14",
+      "stopNumber": 14,
+      "name": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills",
+      "location": "Mullayanagiri, Chandra Drona Parvata, Chikkamagaluru, Karnataka",
+      "deity": "Tapasvi Sri Mulappa Swamy Shiva Shrine (Highest Peak in Karnataka, 1,930m)",
+      "lat": 13.3909,
+      "lng": 75.7214,
+      "use3DTerrain": true,
+      "elevationMeters": 1930,
+      "seasonContext": "Rolling emerald Shola grasslands above floating clouds & Arabica coffee estates",
+      "story": "Crowning Karnataka's highest mountain peak at **1,930m (6,330 ft)** above winding Chikkamagaluru coffee estates sits the serene stone shrine and cave of Siddha saint **Mulappa Swamy** overlooking sweeping Shola grasslands.",
+      "photoUrl": "https://tranquilterrain.com/content/uploads/2026/11/mullayanagiri-peak-aerial-1600x900.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=LKJ4eYLBMCk",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "shiva",
+        "himalaya",
+        "scenic-journey"
+      ],
+      "gallery": [
+        {
+          "url": "https://tranquilterrain.com/content/uploads/2026/11/mullayanagiri-peak-aerial-1600x900.jpg",
+          "label": "Mullayanagiri Summit Shrine (1,930m)",
+          "category": "exterior",
+          "caption": "Cloud-kissed Chandra Drona summit cradling Mulappa Swamy temple high above Malnad ridges"
+        },
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL0BobYYdqi0znE1x7SUqgz_Osould4wAG6lt2AwNejSVc_s0vCGIqWJoh7QzE5ncUKgezA5w2_d8colSc9dFYv6_XynGRjrpQhlYg_vTpgKcyb4Ks4dVSqyOxckVVSsNjVUh1b1ZKpww/s1600/mullayanagiri.jpg",
+          "label": "464 Scenic Ridge Steps",
+          "category": "scenic",
+          "caption": "Stone pathway winding smoothly up breezy green Shola slopes toward the shrine"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/HoranaduAnnapurneswariTemple.jpg/330px-HoranaduAnnapurneswariTemple.jpg",
+          "label": "Malnad Highland Gateway",
+          "category": "interior",
+          "caption": "Hillside guardian steps framing Chikkamagaluru's misty temple circuits"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Vidyashankara_Temple_at_Shringeri.jpg",
+          "label": "Main Idol & Sanctum",
+          "caption": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills — Sanctum idol & Garbhagriha devotional focus",
+          "category": "idol"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Horanadu_Temple_Entrance_%2832965363862%29.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Himavad_Gopalaswamy_Temple025.jpg/1280px-Himavad_Gopalaswamy_Temple025.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Talakaveri_areal_view.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Thirunelli_Temple%2C_Brahmagiri_2007.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belur%2C_Chennakeshava_Temple_%289882102615%29.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hoysaleshwara_temple_in_Monsoon.JPG",
+          "label": "Annual Utsav & Procession",
+          "caption": "Chikkamagaluru — Mullayanagiri Peak Shrine & Malnad Coffee Hills — Annual Utsav, floating diyas & festive congregation",
+          "category": "festival"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "At the windy summit rests a quiet white-stone **Shiva Lingam & Paduka** shrine dedicated to **Tapasvi Mulappa Swamy** beside ancient cliffside meditation caves facing Nandi.",
+        "popularLegends": "17th-century saint Mulappa Swamy meditated inside these misty caves above the clouds; locals still light ghee lamps before dawn believing his silent tapas guards Malnad's gentle coffee hills.",
+        "historicalDetails": "Perched atop **Chandra Drona Parvata** (Horse-Shoe Mountain), forming the highest elevation anywhere between the Nilgiris and the Himalayas!",
+        "mythologyRefs": "Celebrated across Malnad folklore alongside nearby Deviramma Betta and Sharada Peetham Sringeri.",
+        "journeyTip": "Vehicles drive right up to Sarpadhari / Base Parking leaving just ~460 gentle paved stone steps with cool mountain breezes—enjoy estate filter coffee on the descent!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "LKJ4eYLBMCk",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Kukke, Dharmasthala, Udupi, Sringeri & Horanadu Temple Journey",
+          "url": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+          "youtubeId": "M3WD97AuOJo",
+          "durationHint": "18 min",
+          "deityTag": "Coastal & Malnad Shrines"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "podcast",
+          "title": "Kerala Temples & Nalambalam Tradition — Heritage Guide",
+          "url": "https://www.youtube.com/watch?v=5X_cMif5qPM",
+          "youtubeId": "5X_cMif5qPM",
+          "durationHint": "21 min",
+          "deityTag": "Kerala Heritage"
+        }
+      ],
+      "prasad": {
+        "title": "Chikkamagaluru Hot Malnad Filter Coffee, Jaggery Chikki & Mountain Vibhuti",
+        "details": "Sacred cave Vibhuti, dry-fruit prasad at Mulappa Swamy summit, and world-famous Malnad single-estate Arabica filter coffee & pepper jaggery brewed right down the slope."
+      },
+      "rituals": "Quiet cave-entrance Shiva diya lighting and mountain breeze Darshan of Mulappa Swamy Lingam & Nandi at 1,930m.",
+      "annualFestivals": "Maha Shivaratri summit night lamps & Deepavali Deviramma Hill torchlight beacon.",
+      "culturalPractice": "Malnad coffee-estate harvest folklore & peaceful mountain hill-walking traditions.",
+      "mythology": {
+        "epicSource": "Malnad Siddha Folklore (Tapasvi Mulappa Swamy)",
+        "deityForm": "Mountain-Summit Shiva Lingam & Tapasvi Cave",
+        "episode": "Ancient Siddha yogi Mulappa Swamy meditated high above clouds atop Chandra Drona horse-shoe ridge."
+      },
+      "history": {
+        "ageApprox": "Traditional Siddha cave >350+ years; stepped path & summit shrine conserved in modern times",
+        "builtBy": "Malnad devotees along Chandra Drona Parvata",
+        "historicalEvents": "Standing 1,930m tall—highest summit between the Nilgiris and Himalayas—just north of India's historic birthplace of coffee at Baba Budangiri!"
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-15",
+      "stopNumber": 15,
+      "name": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri",
+      "location": "Brahmagiri Hills, Kodagu (Coorg), Karnataka",
+      "deity": "Maa Kaveri (Brahmakundike Origin Pond) & Sri Agastheeswara Shiva",
+      "lat": 12.3853,
+      "lng": 75.4906,
+      "use3DTerrain": true,
+      "elevationMeters": 1276,
+      "seasonContext": "Crisp Kodagu mist curling over sacred Brahmagiri spring where Kaveri emerges",
+      "story": "High on mist-wrapped **Brahmagiri Hill** (1,276m) in Kodagu bubbles the tiny square spring (**Kundike**) where **Mother Kaveri** first touches Earth—later uniting with Bhagamandala Triveni Sangama before nourishing all of South India down to Poompuhar.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Thalakkaveri_Temple%2C_Karnataka.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=W0F7FgO9D_k",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "devi",
+        "river-sea",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Thalakkaveri_Temple%2C_Karnataka.jpg",
+          "label": "Sacred Brahmakundike Origin Spring",
+          "category": "idol",
+          "caption": "Devotees standing in prayer beside the holy bathing tank fed directly from Mother Kaveri's spring"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Talakaveri_Temple%2C_Talacauvery_and_surroundings_%2836%29.jpg",
+          "label": "Brahmagiri Shrine & Steps",
+          "category": "exterior",
+          "caption": "Tiered red-and-granite temple terraces cradling the mountain origin of Kaveri"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Talakaveri_areal_view.jpg",
+          "label": "Cloud Forest Panorama",
+          "category": "scenic",
+          "caption": "View overlooking Kodagu coffee valleys & Bhagamandala from Talacauvery upper platform"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Zangdopelri_Temple_of_Namdroling_Monastery_in_2005.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Namdroling_Monastery_%284462331507%29.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg/1280px-Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Himavad_Gopalaswamy_Temple025.jpg/1280px-Himavad_Gopalaswamy_Temple025.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Thirunelli_Temple%2C_Brahmagiri_2007.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL0BobYYdqi0znE1x7SUqgz_Osould4wAG6lt2AwNejSVc_s0vCGIqWJoh7QzE5ncUKgezA5w2_d8colSc9dFYv6_XynGRjrpQhlYg_vTpgKcyb4Ks4dVSqyOxckVVSsNjVUh1b1ZKpww/s1600/mullayanagiri.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nilavilak%2Ca_tradition_lamp.jpg",
+          "label": "Annual Utsav & Procession",
+          "caption": "Talacauvery & Bhagamandala — Sacred Origin of River Kaveri — Annual Utsav, floating diyas & festive congregation",
+          "category": "festival"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "The primary focus is the small square **Brahmakundike** spring canopy feeding the **Snana Ghat** bathing pool, flanked by an ancient **Agastheeswara Shiva Lingam** and Lord Mahaganapathi shrine.",
+        "popularLegends": "Because **Sage Agastya** carried River Kaveri inside his Kamandalu pot across the Deccan, **Lord Ganesha** took a crow's form atop Brahmagiri Hill and tipped the vessel over so her life-giving waters would bless all farmers across Karnataka and Tamil Nadu!",
+        "historicalDetails": "Every year at the exact astronomical second of **Tula Sankramana** (Oct 17–18), the tiny spring water surges mysteriously upward (`Theerthodbhava`) before hundreds of thousands of devotees.",
+        "mythologyRefs": "Kaveri Mahatmyam (Skanda Purana) calls Kaveri the Dakshina Ganga linking Kodagu directly to Srirangapatna, Srirangam & Kumbakonam!",
+        "journeyTip": "Vehicles drive straight up to the courtyard gate! Combine Talacauvery with **Bhagamandala Triveni Sangama** (20 min down the hill) for both Kaveri Sangama and Bhagandeshwara darshan."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "W0F7FgO9D_k",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "river-ghat",
+      "ambientLabel": "Sacred River Rapids & Evening Bells",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Kukke, Dharmasthala, Udupi, Sringeri & Horanadu Temple Journey",
+          "url": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+          "youtubeId": "M3WD97AuOJo",
+          "durationHint": "18 min",
+          "deityTag": "Coastal & Malnad Shrines"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "podcast",
+          "title": "Kerala Temples & Nalambalam Tradition — Heritage Guide",
+          "url": "https://www.youtube.com/watch?v=5X_cMif5qPM",
+          "youtubeId": "5X_cMif5qPM",
+          "durationHint": "21 min",
+          "deityTag": "Kerala Heritage"
+        }
+      ],
+      "prasad": {
+        "title": "Talacauvery Theertha Kalash, Coorg Wild Honey & Cardamom Akshata",
+        "details": "Blessed sacred water filled from Brahmakundike in small brass flasks plus wild Kodagu forest honey, pepper, and cardamom prasad below the steps."
+      },
+      "rituals": "Sprinkling sacred spring water from the square Brahmakundike pool, lighting brass lamps beside Agastheeswara Lingam, and praying down at Bhagamandala Triveni.",
+      "annualFestivals": "**Tula Sankramana** (October 17–18 miraculous `Theerthodbhava` fountain eruption) & Cauvery Changrandi.",
+      "culturalPractice": "Traditional Kodava folk worship, brass ceremonial lamps & Kaveri Arati hymns.",
+      "mythology": {
+        "epicSource": "Skanda Purana (Kaveri Mahatmyam) — Lord Ganesha & Sage Agastya",
+        "deityForm": "Goddess Kaveri (Brahmakundike Spring) & Agastheeswara Shiva",
+        "episode": "Lord Ganesha disguised as a crow tipped Agastya's Kamandalu pot so Mother Kaveri surged forth from Brahmagiri to bless the South."
+      },
+      "history": {
+        "ageApprox": "Puranic & Chola-Kodava antiquity (>1,000+ yrs); granite tiers restored by Mysuru & Kodagu rulers",
+        "builtBy": "Haleri Kodagu Rajas & renovated cleanly in granite by modern shrine trusts",
+        "historicalEvents": "Astronomically marks South India's Kaveri river cycle every Tula Sankramana sunrise/midnight since ancient times."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-16",
+      "stopNumber": 16,
+      "name": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri)",
+      "location": "Bylakuppe, Kushalnagar (near Madikeri, Kodagu), Karnataka",
+      "deity": "Padmasambhava, Shakyamuni Buddha & Amitayus (40-ft Golden Statues)",
+      "lat": 12.4307,
+      "lng": 75.9668,
+      "use3DTerrain": false,
+      "elevationMeters": 845,
+      "seasonContext": "Soaring golden Tibetan pagodas, fluttering prayer flags & deep monastic chants near Madikeri",
+      "story": "An unforgettable Himalayan-style Tibetan sanctuary nestled unexpectedly amid Kodagu sandalwood and coffee country near Madikeri—hosting **three towering 40-foot gold-gilded Buddha statues**, vibrant Zangdok Palri murals, and peaceful red-robed monks chanting inside the Golden Temple.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Zangdopelri_Temple_of_Namdroling_Monastery_in_2005.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=W0F7FgO9D_k",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "buddhist",
+        "heritage",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Zangdopelri_Temple_of_Namdroling_Monastery_in_2005.jpg",
+          "label": "Zangdok Palri Golden Temple",
+          "category": "exterior",
+          "caption": "Soaring multicolored Tibetan roofs & Dharma Wheel shining in Kushalnagar near Madikeri"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Namdroling_Monastery_%284462331507%29.jpg",
+          "label": "Namdroling Padmasambhava Courtyard",
+          "category": "interior",
+          "caption": "Ornate golden eaves, thangka murals & calm flower gardens inside the monastery grounds"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Namrodoling_Monastery_Bylakuppe2.jpg",
+          "label": "Tibetan Ceremonial Entrance Arch",
+          "category": "street",
+          "caption": "Traditional dragon-and-gold entrance welcoming travelers from Madikeri & Mysuru"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Namdroling_Monastery_%2816068765417%29.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri) — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Talakaveri_Temple%2C_Talacauvery_and_surroundings_%2836%29.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri) — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Thalakkaveri_Temple%2C_Karnataka.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri) — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg/1280px-Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri) — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2005-himavad-gopalaswamy.jpg/1280px-2005-himavad-gopalaswamy.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri) — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Thirunelli_Temple%2C_Brahmagiri_2007.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri) — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Bylakuppe — Namdroling Monastery (Tibetan Golden Temple near Madikeri) — Annual Utsav, floating diyas & festive congregation",
+          "category": "evening"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "Inside the monumental **Padmasambhava Buddhist Vihara (Golden Temple)** rise three jaw-dropping **40-to-60-foot gold-plated copper statues**: **Guru Padmasambhava (center)**, **Shakyamuni Buddha**, and **Amitayus**, ringed by delicate hand-painted mandala ceiling murals.",
+        "popularLegends": "Named **Namdroling (Thegchog Namdrol Shedrub Dargye Ling)**, it preserves ancient Tibetan Nyingma spiritual lineages peacefully in South India—earning Kodagu visitors the affectionate nickname 'Mini Tibet of South India'.",
+        "historicalDetails": "Established in **1963 CE** by **His Holiness Penor Rinpoche** on forest land generously granted by the Government of Karnataka; the soaring Golden Temple itself was consecrated in **1999 CE** and houses over 5,000 monks and nuns.",
+        "mythologyRefs": "Connects directly to Guru Padmasambhava heritage alongside Sikkim's Samdruptse & Nepal's Boudhanath Stupa in your archive!",
+        "journeyTip": "Flat paved monastery lawns, free entry, and quiet prayer wheels under shade trees make Bylakuppe deeply calming for seniors—visit around 1 PM to hear deep Dungchen horns & communal chanting."
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "W0F7FgO9D_k",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "kirtan-sarovar",
+      "ambientLabel": "Amrit Sarovar & Meditative Harmonium",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Bylakuppe Golden Temple (Namdroling Monastery) Walking Tour",
+          "url": "https://www.youtube.com/watch?v=W0F7FgO9D_k",
+          "youtubeId": "W0F7FgO9D_k",
+          "durationHint": "21 min",
+          "deityTag": "Guru Padmasambhava & Buddha"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "High Himalayan Morning Flute & Monastery Bells",
+          "url": "https://www.youtube.com/watch?v=sSP_vUHJbPg",
+          "youtubeId": "sSP_vUHJbPg",
+          "durationHint": "40 min",
+          "deityTag": "Himalayan Shrines"
+        },
+        {
+          "kind": "podcast",
+          "title": "Himalayan Char Dham & Adi Shankaracharya Legacy Podcast",
+          "url": "https://www.youtube.com/watch?v=Fnir46ENxfg",
+          "youtubeId": "Fnir46ENxfg",
+          "durationHint": "19 min",
+          "deityTag": "Char Dham & Adi Shankara"
+        }
+      ],
+      "prasad": {
+        "title": "Tibetan Butter Tea, Khapse Biscuit Offering & Kushalnagar Coffee-Cardamom",
+        "details": "Peaceful monastery courtyards offer blessed **Tsog** sweets, aromatic butter tea, Tibetan noodle thukpa/momos in Bylakuppe lanes, and spun prayer-wheel blessings."
+      },
+      "rituals": "Spinning giant brass Mani prayer wheels clockwise, butter-lamp lighting, and joining 1 PM melodic monastic horn-and-drum chanting inside the Golden Temple.",
+      "annualFestivals": "**Losar (Tibetan New Year masked Cham dances)**, Saka Dawa (Buddha Purnima), and Guru Rinpoche Tsechu.",
+      "culturalPractice": "Authentic Tibetan **Thangka scroll painting**, gilded metal-repoussé statue making, and synchronized Nyingma monastic debates.",
+      "mythology": {
+        "epicSource": "Vajrayana Nyingma Lineage — Guru Padmasambhava & Lord Shakyamuni",
+        "deityForm": "Three 40-ft Gold-Plated Buddhas (Padmasambhava, Shakyamuni & Amitayus)",
+        "episode": "Embodies Padmasambhava's Pure Land ('Zangdok Palri' — Copper-Colored Mountain) recreated harmoniously in Coorg's forest hills."
+      },
+      "history": {
+        "ageApprox": "Monastery founded 1963 CE (Golden Temple consecrated 1999 CE)",
+        "builtBy": "His Holiness Penor Rinpoche with Tibetan refugees welcomed by Karnataka Government",
+        "historicalEvents": "Largest teaching center of the Nyingma Tibetan Buddhist lineage in the world today—home to over 5,000 monks and nuns."
+      }
+    },
+    {
+      "id": "karnataka-local-tbd-17",
+      "stopNumber": 17,
+      "name": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South)",
+      "location": "Kalpetta & Brahmagiri Hills, Wayanad, Kerala",
+      "deity": "Jain Tirthankara Parshvanatha (Mirror Shrine) & Sri Thirunelli Mahavishnu",
+      "lat": 11.6138,
+      "lng": 76.0858,
+      "use3DTerrain": true,
+      "elevationMeters": 1050,
+      "seasonContext": "Misty Vellarimala & Brahmagiri rainforest hills across Wayanad border",
+      "story": "Perched amid Wayanad's cool coffee-and-tea hills just past Bandipur & Coorg: marvel at the glittering **Koottamundu Jain Glass Temple** on Vellarimala slope where thousands of interior mirrors multiply every oil lamp into infinity, alongside ancient forest **Thirunelli** ('Kashi of the South') beside Papanasini mountain stream.",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Thirunelli_Temple%2C_Brahmagiri_2007.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=W0F7FgO9D_k",
+      "isJourneyHighlight": false,
+      "isLandmark": true,
+      "tags": [
+        "vishnu",
+        "devi",
+        "himalaya",
+        "festival-prasad"
+      ],
+      "gallery": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Thirunelli_Temple%2C_Brahmagiri_2007.jpg",
+          "label": "Thirunelli Brahmagiri Sanctuary",
+          "category": "exterior",
+          "caption": "Thousand-year-old granite-and-tile Wayanad shrine cradled inside forested Brahmagiri peaks"
+        },
+        {
+          "url": "https://www.wayanadtourpackages.com/wp-content/uploads/2023/01/photo-91-173901-1.jpg",
+          "label": "Koottamundu Glass Temple Mirrors",
+          "category": "interior",
+          "caption": "Glittering mirror-mosaic interior walls reflecting sacred lamps inside Kalpetta Glass Temple"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Thirunelli_Maha_Vishnu_temple_in_Wayanad_region_Kerala_India.jpg",
+          "label": "Ancient Wayanad Granite Colonnade",
+          "category": "scenic",
+          "caption": "Carved stone pillars leading down toward the crystal Papanasini mountain stream"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nilavilak%2Ca_tradition_lamp.jpg",
+          "label": "Interiors & Mandapam",
+          "caption": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South) — Carved stone mandapam & inner courtyard corridors",
+          "category": "interior"
+        },
+        {
+          "url": "https://images.pexels.com/photos/35662628/pexels-photo-35662628.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
+          "label": "Evening & Night Lights",
+          "caption": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South) — Evening Sandhya Aarti & warm twilight illumination",
+          "category": "evening"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Himavad_Gopalaswamy_Temple025.jpg/1280px-Himavad_Gopalaswamy_Temple025.jpg",
+          "label": "Evening & Night Lights",
+          "caption": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South) — Night floodlit shikara & tranquil after-dark vista",
+          "category": "evening"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Talakaveri_areal_view.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South) — Approaching temple bazaar street & Pilgrim avenue",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Zangdopelri_Temple_of_Namdroling_Monastery_in_2005.jpg",
+          "label": "Temple Streets & Bazaars",
+          "caption": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South) — Fresh marigold, jasmine & puja-basket roadside shops",
+          "category": "street"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kukke_Subramanya_Temple.jpg",
+          "label": "Sacred Prasad & Offerings",
+          "caption": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South) — Sacred temple prasad, earthen pots & traditional offerings",
+          "category": "prasad"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Thrissur_Pooram.JPG",
+          "label": "Annual Utsav & Procession",
+          "caption": "Wayanad — Koottamundu Glass Temple & Thirunelli (Kashi of the South) — Annual Utsav, floating diyas & festive congregation",
+          "category": "festival"
+        }
+      ],
+      "tourGuide": {
+        "idolAndSanctum": "At **Koottamundu Glass Temple (Vellarimala, Kalpetta)**, the central white marble idol of **Bhagavan Parshvanatha** gleams endlessly across hundreds of geometric mirror tiles; north across Wayanad at **Thirunelli** sits an ancient four-armed **Maha Vishnu (Chaturbhuja)** murti consecrated by Lord Brahma himself!",
+        "popularLegends": "Lord Brahma descended atop Brahmagiri Valley and found a Vishnu idol resting under a gooseberry (**Nelli**) tree—hence **Thiru-Nelli**! Devotees bathe in the crystal **Papanasini** forest waterfall stream beside it for ancestral peace.",
+        "historicalDetails": "Koottamundu Glass Temple was lovingly crafted along Vellarimala slopes in the 20th century in classic North–South Jain mirrorwork; **Thirunelli Temple** carries 10th-century Chera copper-plate grants over **1,000+ years** old.",
+        "mythologyRefs": "Padma Purana & Kerala heritage celebrate Thirunelli's **Papanasini** cascade alongside Gaya and Kashi for ancestral Tharpanam blessings.",
+        "journeyTip": "An enchanting green Wayanad loop directly south of Gopalaswamy Betta & Coorg—pair Kalpetta's glittering Glass Temple with Soochipara / Meenmutty falls or Thirunelli's forest stream!"
+      },
+      "yatraId": "karnataka-local-tbd",
+      "yatraName": "Karnataka, Tirupati, Coorg & Wayanad Local Yatras (Ex Bengaluru)",
+      "dayLabel": "Local Weekend Yatra",
+      "youtubeId": "W0F7FgO9D_k",
+      "visited": true,
+      "tripColor": "#c2410c",
+      "travelDateBadge": "Local Yatras",
+      "travelDateLabel": "Local Weekend Pilgrimages (Ex Bengaluru)",
+      "ambientProfile": "himalaya-wind",
+      "ambientLabel": "Himalayan Breeze & Singing Bowl",
+      "audioLinks": [
+        {
+          "kind": "temple-bhajan",
+          "title": "Kukke, Dharmasthala, Udupi, Sringeri & Horanadu Temple Journey",
+          "url": "https://www.youtube.com/watch?v=M3WD97AuOJo",
+          "youtubeId": "M3WD97AuOJo",
+          "durationHint": "18 min",
+          "deityTag": "Coastal & Malnad Shrines"
+        },
+        {
+          "kind": "deity-hymn",
+          "title": "Krishna Nee Begane Baro — Ranjani & Gayatri Classical",
+          "url": "https://www.youtube.com/watch?v=e4-J0D9v86I",
+          "youtubeId": "e4-J0D9v86I",
+          "durationHint": "8 min",
+          "deityTag": "Balakrishna"
+        },
+        {
+          "kind": "podcast",
+          "title": "Kerala Temples & Nalambalam Tradition — Heritage Guide",
+          "url": "https://www.youtube.com/watch?v=5X_cMif5qPM",
+          "youtubeId": "5X_cMif5qPM",
+          "durationHint": "21 min",
+          "deityTag": "Kerala Heritage"
+        }
+      ],
+      "prasad": {
+        "title": "Wayanad Papanasini Water, Thirunelli Unniappam, Payasam & Malabar Spice Tea",
+        "details": "Fragrant banana-jaggery Unniappam & Paalpayasam at Thirunelli alongside fresh Wayanad cardamom tea, cinnamon & pepper harvested right below Koottamundu's Glass Temple hill."
+      },
+      "rituals": "Mirror-lamp contemplation before Bhagavan Parshvanatha at Koottamundu Glass Temple, plus Papanasini mountain stream ablution & ancestral Bali at Thirunelli.",
+      "annualFestivals": "Mahavir Jayanti & Paryushana at Koottamundu; Karkidaka Vavu (ancestral Papanasini day) & Vishu at Thirunelli.",
+      "culturalPractice": "Jain mirror-mosaic craft architecture combined with classical Kerala Sopana Sangeetham Idakka beats.",
+      "mythology": {
+        "epicSource": "Jain Parshvanatha Heritage & Padma Purana (Kashi of the South — Brahma's Gooseberry Shrine)",
+        "deityForm": "Bhagavan Parshvanatha reflected in Mirrors & Chaturbhuja Thirunelli Vishnu",
+        "episode": "Lord Brahma recognized Vishnu beneath a wild Nelli (gooseberry) tree in Brahmagiri valley and created the crystal Papanasini stream."
+      },
+      "history": {
+        "ageApprox": "Koottamundu Glass Temple (modern mirror sanctuary); Thirunelli Granite Shrine >1,000 years (10th-century Chera inscriptions)",
+        "builtBy": "Malabar Jain patrons at Kalpetta & Chera King Bhaskara Ravi Varman era at Thirunelli",
+        "historicalEvents": "Thirunelli served for centuries as Wayanad's foremost forest sanctuary linking Mysuru–Kodagu to northern Malabar."
       }
     }
   ],

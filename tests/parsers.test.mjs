@@ -45,17 +45,17 @@ test('extractYouTubeId supports watch, shorts, youtu.be, and embed URLs', () => 
   assert.equal(extractYouTubeId(''), '');
 });
 
-test('bundled data/yatra-data.json has 10 trips, 129 places (108 visited + 21 virtual), zero duplicate images, and complete metadata', () => {
+test('bundled data/yatra-data.json has 11 trips, 144 places (125 visited + 19 virtual), zero duplicate images, and complete metadata', () => {
   const raw = fs.readFileSync(path.join(APP_ROOT, 'data/yatra-data.json'), 'utf8');
   const dataset = JSON.parse(raw);
 
-  assert.equal(dataset.trips.length, 10);
-  assert.equal(dataset.places.length, 129);
+  assert.equal(dataset.trips.length, 11);
+  assert.equal(dataset.places.length, 144);
 
   const visitedPlaces = dataset.places.filter((p) => p.visited === true);
   const virtualPlaces = dataset.places.filter((p) => p.visited === false);
-  assert.equal(visitedPlaces.length, 108);
-  assert.equal(virtualPlaces.length, 21);
+  assert.equal(visitedPlaces.length, 125);
+  assert.equal(virtualPlaces.length, 19);
 
   for (const trip of dataset.trips) {
     assert.ok(trip.color && /^#[0-9a-fA-F]{6}$/.test(trip.color), `Missing hex color for trip ${trip.id}`);
@@ -95,9 +95,9 @@ test('bundled data/yatra-data.json has 10 trips, 129 places (108 visited + 21 vi
     assert.ok(Array.isArray(place.audioLinks) && place.audioLinks.length >= 2, `Expected >= 2 audio links for ${place.id}`);
   }
 
-  // Strictly 100% unique primary images across all 129 places
-  assert.equal(seenPrimaries.size, 129, `Expected 129 unique primary gallery[0] URLs, got ${seenPrimaries.size}`);
-  assert.equal(seenPhotoUrls.size, 129, `Expected 129 unique photoUrl values, got ${seenPhotoUrls.size}`);
+  // Strictly 100% unique primary images across all 144 places
+  assert.equal(seenPrimaries.size, 144, `Expected 144 unique primary gallery[0] URLs, got ${seenPrimaries.size}`);
+  assert.equal(seenPhotoUrls.size, 144, `Expected 144 unique photoUrl values, got ${seenPhotoUrls.size}`);
 
   const namesBlob = dataset.places.map((p) => p.name.toLowerCase()).join(' | ');
   for (const needle of [
@@ -117,11 +117,11 @@ test('bundled data/yatra-data.json has 10 trips, 129 places (108 visited + 21 vi
   }
 
   const milestones = computeMilestones(dataset.trips, dataset.places);
-  assert.equal(milestones.totalTrips, 10);
+  assert.equal(milestones.totalTrips, 11);
   assert.equal(milestones.datedTrips, 6);
-  assert.equal(milestones.timelessTrips, 4);
-  assert.equal(milestones.visitedPlacesCount, 108);
-  assert.equal(milestones.virtualPlacesCount, 21);
+  assert.equal(milestones.timelessTrips, 5);
+  assert.equal(milestones.visitedPlacesCount, 125);
+  assert.equal(milestones.virtualPlacesCount, 19);
   assert.equal(milestones.charDhamsVisited.count, 4);
   assert.ok(milestones.divyaDeshamsCount >= 22, `Expected >= 22 Divya Deshams, got ${milestones.divyaDeshamsCount}`);
   assert.ok(milestones.circuits.includes('4/4 India Char Dham Complete'));
@@ -250,14 +250,14 @@ test('zero-PII audit: no personal traveler names, PNRs, tickets, or corp links i
   scanDir(APP_ROOT);
 });
 
-test('yatra-data.json has 10 unique photos per place, 129/129 unique primaries, rich prasad/mythology/history & categorized media', async () => {
+test('yatra-data.json has 10 unique photos per place, 144/144 unique primaries, rich prasad/mythology/history & categorized media', async () => {
   const dataPath = path.join(APP_ROOT, 'data', 'yatra-data.json');
   const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
   const places = data.places;
-  assert.equal(places.length, 129);
+  assert.equal(places.length, 144);
 
   const primarySet = new Set(places.map((p) => p.photoUrl));
-  assert.equal(primarySet.size, 129, 'All 129 places must have unique primary photos');
+  assert.equal(primarySet.size, 144, 'All 144 places must have unique primary photos');
 
   const validKinds = new Set(['temple-bhajan', 'deity-hymn', 'dance-culture', 'podcast']);
   for (const p of places) {
@@ -286,6 +286,31 @@ test('yatra-data.json has 10 unique photos per place, 129/129 unique primaries, 
   const bhadrachalam = places.find((p) => p.id === 'bhadrachalam-2022-02-3');
   assert.match(bhadrachalam.culturalPractice, /Ramadasu/i);
   assert.match(bhadrachalam.history.builtBy, /Gopanna|Ramadasu/i);
+
+  // Spot-checks across all 17 added Karnataka/Tirupati/Wayanad local temples
+  const expectedLocalIds = [
+    'karnataka-local-tbd-1', // Tirupati
+    'karnataka-local-tbd-2', // Udupi
+    'karnataka-local-tbd-3', // Karkala
+    'karnataka-local-tbd-4', // Sringeri
+    'karnataka-local-tbd-5', // Horanadu
+    'karnataka-local-tbd-6', // Belur
+    'karnataka-local-tbd-7', // Halebidu
+    'karnataka-local-tbd-8', // Shravanabelagola
+    'karnataka-local-tbd-9', // Gopalaswamy Betta
+    'karnataka-local-tbd-10', // Ranganathittu
+    'karnataka-local-tbd-11', // Lepakshi
+    'karnataka-local-tbd-12', // Kukke Subramanya
+    'karnataka-local-tbd-13', // Dharmasthala
+    'karnataka-local-tbd-14', // Chikkamagaluru
+    'karnataka-local-tbd-15', // Talacauvery
+    'karnataka-local-tbd-16', // Bylakuppe Golden Temple
+    'karnataka-local-tbd-17', // Wayanad Glass Temple & Thirunelli
+  ];
+  for (const id of expectedLocalIds) {
+    const found = places.find((p) => p.id === id);
+    assert.ok(found && found.visited === true, `Expected visited local temple ${id}`);
+  }
 
   const { composeTourGuideBeats } = await import('../src/audio-engine.js');
   const beats = composeTourGuideBeats(puri, 'en-IN');

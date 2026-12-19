@@ -55,6 +55,7 @@ let activePlaceId = 'nepal-2019-08-2';
 let activeTripFilter = 'all';
 let mapTripFilter = 'all';
 let mapViewMode = '2d-all';
+let mapColorMode = 'status'; // 'status' | 'trip'
 let picsFilter = 'all';
 let selectedDeityId = 'char-dham-vishnu';
 let videosSubTab = 'clips';
@@ -1175,6 +1176,16 @@ function render() {
       mapViewMode,
       onChangeMapViewMode: (mode) => {
         mapViewMode = mode;
+        render();
+      },
+      mapColorMode,
+      onChangeMapColorMode: (mode) => {
+        mapColorMode = mode;
+        render();
+      },
+      onToggleVisited: async (placeId, nextVisited) => {
+        await toggleVisited(placeId, nextVisited);
+        appState = await loadInitialData();
         render();
       },
       onOpenPlaceDetail: openPlaceDetailDialog,

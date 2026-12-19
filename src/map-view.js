@@ -149,6 +149,9 @@ export function renderMapView(container, ctx) {
     onChangeMapTripFilter,
     mapViewMode = '2d-all',
     onChangeMapViewMode,
+    mapColorMode = 'status',
+    onChangeMapColorMode,
+    onToggleVisited,
     onOpenPlaceDetail,
     onOpenVirtualTour,
     onOpenVideo,
@@ -240,6 +243,21 @@ export function renderMapView(container, ctx) {
             </button>
           </div>
 
+          <div class="map-status-bar" role="group" aria-label="Filter visited and not yet visited places">
+            <button type="button" class="map-status-pill ${mapTripFilter === 'all' ? 'is-active' : ''}" data-map-quick-filter="all">
+              All (${state.places.length})
+            </button>
+            <button type="button" class="map-status-pill is-visited-pill ${mapTripFilter === 'visited' ? 'is-active' : ''}" data-map-quick-filter="visited">
+              <span class="legend-swatch is-visited-swatch" aria-hidden="true"></span>✓ Visited (${visitedCount})
+            </button>
+            <button type="button" class="map-status-pill is-unvisited-pill ${mapTripFilter === 'virtual-wishlist' ? 'is-active' : ''}" data-map-quick-filter="virtual-wishlist">
+              <span class="legend-swatch is-unvisited-swatch" aria-hidden="true"></span>✨ Not Visited (${virtualCount})
+            </button>
+            <button type="button" class="map-status-pill" id="map-color-mode-btn" aria-pressed="${String(mapColorMode === 'status')}" title="Switch between 2-color Visited/Unvisited pins and per-trip colors">
+              ${mapColorMode === 'status' ? '🎨 2-Color' : '🎨 By Trip'}
+            </button>
+          </div>
+
           ${
             is3DMode
               ? `
@@ -315,6 +333,18 @@ export function renderMapView(container, ctx) {
           <button type="button" class="btn btn-compact" id="map-overview-btn" aria-label="Fit entire country on map">🌏 Fit All</button>
         </div>
 
+        <!-- Always-Visible Bottom-Left Color Key -->
+        <div class="map-color-key" role="group" aria-label="Map pin color key">
+          <button type="button" class="map-key-item" data-map-quick-filter="visited" data-key-toggle="true">
+            <span class="legend-swatch is-visited-swatch" aria-hidden="true"></span>
+            <span>Visited (${visitedCount})</span>
+          </button>
+          <button type="button" class="map-key-item" data-map-quick-filter="virtual-wishlist" data-key-toggle="true">
+            <span class="legend-swatch is-unvisited-swatch" aria-hidden="true"></span>
+            <span>Not Visited (${virtualCount})</span>
+          </button>
+        </div>
+
         <!-- Floating Compact Preview Card (Replaces bulky detail box) -->
         <section class="card map-floating-card" id="map-floating-card" ${previewCardOpen ? '' : 'hidden'} aria-live="polite"></section>
       </div>
@@ -358,6 +388,9 @@ export function renderMapView(container, ctx) {
               ? `<button type="button" class="btn btn-compact" id="map-fc-vid">🎬 Video</button>`
               : ''
           }
+          <button type="button" class="btn btn-compact ${place.visited === false ? 'btn-virtual-outline' : ''}" id="map-fc-visited">
+            ${place.visited === false ? '✓ Mark Visited' : '✓ Visited'}
+          </button>
         </div>
       </div>
     `;
@@ -396,6 +429,11 @@ export function renderMapView(container, ctx) {
     floatingCard.querySelector('#map-fc-vid')?.addEventListener('click', (e) => {
       onOpenVideo(place, e.currentTarget);
     });
+    floatingCard.querySelector('#map-fc-visited')?.addEventListener('click', async () => {
+      const nextVisited = place.visited === false;
+      await onToggleVisited?.(place.id, nextVisited);
+      onNotify?.(`${place.name} marked as ${nextVisited ? 'Visited' : 'Not Yet Visited'}.`);
+    });
   }
 
   if (previewCardOpen && selected) {
@@ -425,6 +463,21 @@ export function renderMapView(container, ctx) {
       const tid = btn.dataset.legendTrip;
       onChangeMapTripFilter(tid === mapTripFilter && tid !== 'all' ? 'all' : tid);
     });
+  });
+
+  container.querySelectorAll('[data-map-quick-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const val = btn.dataset.mapQuickFilter;
+      if (btn.dataset.keyToggle === 'true' && val === mapTripFilter && val !== 'all') {
+        onChangeMapTripFilter('all');
+      } else {
+        onChangeMapTripFilter(val);
+      }
+    });
+  });
+
+  container.querySelector('#map-color-mode-btn')?.addEventListener('click', () => {
+    onChangeMapColorMode?.(mapColorMode === 'status' ? 'trip' : 'status');
   });
 
   container.querySelectorAll('[data-fly-place]').forEach((btn) => {
@@ -669,16 +722,19 @@ export function renderMapView(container, ctx) {
           !is3DMode &&
           (p.id === currentPlace?.id || showAllDates || p.isLandmark || isUnvisited || p.isJourneyHighlight);
 
+        const isSingleYatra = !['all', 'visited', 'virtual-wishlist', 'himalayas-3d', 'scenic-journeys'].includes(mapTripFilter);
+        const useStatusColors = mapColorMode === 'status' && !isSingleYatra;
+
         const pinClasses = [
           'shrine-pin',
           p.use3DTerrain ? 'is-mountain' : '',
           p.isJourneyHighlight ? 'is-journey' : '',
-          isUnvisited ? 'is-unvisited' : '',
+          isUnvisited ? 'is-unvisited' : useStatusColors ? 'is-visited-status' : '',
         ]
           .filter(Boolean)
           .join(' ');
 
-        const pinBg = isUnvisited ? '#0d9488' : p.tripColor || '#9a3412';
+        const pinBg = isUnvisited ? '#0d9488' : useStatusColors ? '#b45309' : p.tripColor || '#9a3412';
         const tagSuffix = isUnvisited ? 'Virtual Tour' : p.travelDateBadge || p.dayLabel;
 
         wrap.innerHTML = `

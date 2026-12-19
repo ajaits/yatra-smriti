@@ -85,7 +85,7 @@ export function renderFeedView(container, ctx) {
   const stream =
     activeTripFilter === 'all'
       ? [
-          ...pool.filter((p) => p.visited === false && (p.id === 'virtual-statue-of-unity' || p.id === 'virtual-ganga-boat-ride' || p.id === 'virtual-kedarnath-doli' || p.id === 'virtual-kedarnath-pony' || p.id === 'virtual-tirumala')),
+          ...pool.filter((p) => p.visited === false && (p.id === 'virtual-statue-of-unity' || p.id === 'virtual-ganga-boat-ride' || p.id === 'virtual-kedarnath-doli' || p.id === 'virtual-kedarnath-pony' || p.id === 'virtual-ayodhya-ram')),
           ...pool.filter((p) => p.youtubeId || p.isJourneyHighlight || p.isLandmark),
           ...pool.filter((p) => !p.youtubeId && !p.isJourneyHighlight && !p.isLandmark && p.visited !== false),
         ].filter((item, idx, arr) => arr.findIndex((x) => x.id === item.id) === idx)

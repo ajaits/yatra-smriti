@@ -756,9 +756,83 @@ dialog .media-photo,
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
 }
 
+.map-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  pointer-events: auto;
+}
+
+.map-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 36px;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--text-main);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.map-status-pill.is-active {
+  background: var(--bg-accent);
+  border-color: var(--bg-accent);
+  color: #ffffff;
+}
+
+.map-status-pill.is-unvisited-pill {
+  border-style: dashed;
+  border-color: var(--virtual-accent);
+}
+
+.map-status-pill.is-unvisited-pill.is-active {
+  background: var(--virtual-accent);
+  border-style: solid;
+  border-color: var(--virtual-accent);
+  color: #ffffff;
+}
+
+.legend-swatch.is-visited-swatch {
+  background: #b45309;
+}
+
+.map-color-key {
+  position: absolute;
+  left: 0.65rem;
+  bottom: 0.7rem;
+  z-index: 11;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+}
+
+.map-key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: transparent;
+  border: 0;
+  padding: 0.1rem 0.15rem;
+  color: var(--text-main);
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
 .map-legend-popover {
   position: absolute;
-  top: 3.75rem;
+  top: 6.6rem;
   left: 0.65rem;
   z-index: 14;
   width: min(92vw, 480px);
