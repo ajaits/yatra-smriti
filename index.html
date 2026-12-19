@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="scale-standard">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yatra Smriti — Personal Pilgrimage Memory Book</title>
+  <meta name="description" content="Relive past pilgrimages and explore virtual darshans across India and Nepal with Instagram-style visual stories, full-country 2D & 3D Himalayan maps, Indian English tour narration, temple ambience, and curated videos." />
+  <meta name="theme-color" content="#9a3412" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Yatra Smriti" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/main.css" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+</head>
+<body>
+  <a href="#app-stage" class="skip-link">Skip to pilgrimage stories</a>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-wrap">
+        <div id="brand-logo" class="brand-logo" aria-hidden="true"></div>
+        <h1 class="brand-title">Yatra Smriti</h1>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary views">
+        <button type="button" class="nav-tab" data-view="feed" aria-current="page">🎞 Stories</button>
+        <button type="button" class="nav-tab" data-view="map">🗺 Map</button>
+        <button type="button" class="nav-tab" data-view="temples">🖼 Pics</button>
+        <button type="button" class="nav-tab" data-view="videos">🎬 Videos</button>
+      </nav>
+
+      <div class="header-actions" role="group" aria-label="Audio and menu controls">
+        <button type="button" class="btn btn-compact" id="sound-btn" aria-pressed="false" aria-label="Toggle tour audio and temple ambience">🔇 Audio</button>
+        <button type="button" class="btn btn-compact btn-soft" id="menu-btn" aria-haspopup="dialog" aria-label="Open menu for notes, filters, voice and sync">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+
+  <aside id="memory-toast" class="memory-toast card" hidden role="region" aria-label="On This Day pilgrimage memory reminder"></aside>
+
+  <main id="app-stage" class="app-main" tabindex="-1">
+    <div class="card sync-panel">
+      <h2 class="story-title">Opening your pilgrimage memory book...</h2>
+      <p class="story-copy">Loading 10 yatras and 129 sacred shrines, river drives, doli/pony highlights &amp; virtual tours across India &amp; Nepal.</p>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <button type="button" class="nav-tab" data-view="feed" aria-current="page">
+      <span aria-hidden="true">🎞</span>
+      <span>Stories</span>
+    </button>
+    <button type="button" class="nav-tab" data-view="map">
+      <span aria-hidden="true">🗺</span>
+      <span>Map</span>
+    </button>
+    <button type="button" class="nav-tab" data-view="temples">
+      <span aria-hidden="true">🖼</span>
+      <span>Pics</span>
+    </button>
+    <button type="button" class="nav-tab" data-view="videos">
+      <span aria-hidden="true">🎬</span>
+      <span>Videos</span>
+    </button>
+  </nav>
+
+  <dialog id="menu-dialog" class="memory-dialog menu-drawer-dialog" aria-labelledby="menu-dialog-title">
+    <div id="menu-dialog-body" class="dialog-inner"></div>
+  </dialog>
+
+  <dialog id="virtual-tour-dialog" class="memory-dialog virtual-tour-dialog" aria-labelledby="virtual-tour-title">
+    <div id="virtual-tour-body" class="dialog-inner"></div>
+  </dialog>
+
+  <dialog id="audio-dialog" class="memory-dialog" aria-labelledby="audio-dialog-title">
+    <div id="audio-dialog-body" class="dialog-inner"></div>
+  </dialog>
+
+  <dialog id="video-dialog" class="memory-dialog" aria-labelledby="video-dialog-title">
+    <div id="video-dialog-body" class="dialog-inner"></div>
+  </dialog>
+
+  <dialog id="place-dialog" class="memory-dialog" aria-labelledby="place-dialog-title">
+    <div id="place-dialog-body" class="dialog-inner"></div>
+  </dialog>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
